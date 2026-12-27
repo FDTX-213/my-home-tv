@@ -1,7 +1,6 @@
 import requests
-from concurrent.futures import ThreadPoolExecutor
 
-# 1. إعداد المصدر الوحيد (الرابط الصحيح والكامل)
+# 1. إعداد المصدر الوحيد (iptv-org)
 domain = "iptv-org." + "github.io"
 IPTV_ORG_BASE = "https://" + domain + "/api"
 
@@ -30,7 +29,7 @@ for fd in feeds:
         if fd.get('is_main'):
             feed_langs[(ch_id, None)] = langs
 
-# استبعاد قنوات البالغين وقنوات الولايات المتحدة (US) فقط مع الإبقاء على باقي القنوات
+# استبعاد قنوات البالغين وقنوات الولايات المتحدة (US) فقط
 channel_map = {
     ch['id']: ch for ch in channels
     if not ch.get('is_nsfw', False) and ch.get('country') != 'US'
@@ -72,10 +71,14 @@ islamic_keywords = (
 )
 non_arabic_exclude = ('bangla', 'urdu', 'english', 'french', 'persian', 'farsi', 'turkish', 'indonesian', 'malay')
 
-raw_entries = []
+arabia_news_list = []
+kids_list = []
+nature_list = []
+christianity_list = []
+islamic_list = []
+countries_list = []
 seen_urls = set()
 
-# 2. تجميع القنوات من iptv-org
 for s in streams:
     ch_id = s.get('channel')
     stream_url = s.get('url')
@@ -90,74 +93,10 @@ for s in streams:
     name = s.get('title') or ch.get('name')
     logo = logo_map.get(ch_id, "")
 
-    user_agent = s.get('user_agent', '')
-    referrer = s.get('referrer', '')
-
-    vlc_opts = ""
-    if user_agent:
-        vlc_opts += f'#EXTVLCOPT:http-user-agent={user_agent}\n'
-    if referrer:
-        vlc_opts += f'#EXTVLCOPT:http-referrer={referrer}\n'
-
-    raw_entries.append({
-        'ch_id': ch_id, 'name': name, 'url': stream_url, 'logo': logo,
-        'c_code': c_code, 'categories': categories, 'langs': langs,
-        'vlc_opts': vlc_opts, 'user_agent': user_agent, 'referrer': referrer
-    })
-
-# 3. فلترة خفيفة (تحذف الروابط الميتة فعلياً فقط وتحافظ على القنوات المقيدة جغرافياً)
-def light_check_stream(entry):
-    url = entry['url']
-    if not url.startswith(('http://', 'https://')):
-        return None
-    if any(domain in url for domain in ('youtube.com', 'youtu.be', 'dailymotion.com', 'twitch.tv')):
-        return entry
-
-    headers = {
-        'User-Agent': entry['user_agent'] or 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-    }
-    if entry['referrer']:
-        headers['Referer'] = entry['referrer']
-
-    try:
-        res = requests.get(url, headers=headers, timeout=8, stream=True)
-        status = res.status_code
-        res.close()
-        if status in (404, 410):
-            return None
-        return entry
-    except requests.exceptions.Timeout:
-        return entry
-    except Exception as e:
-        err_msg = str(e).lower()
-        if 'nameresolutionerror' in err_msg or 'failed to resolve' in err_msg:
-            return None
-        return entry
-
-print(f"جاري الفحص الخفيف لـ {len(raw_entries)} رابط...")
-with ThreadPoolExecutor(max_workers=50) as executor:
-    working_entries = [e for e in executor.map(light_check_stream, raw_entries) if e is not None]
-
-print(f"تم الاحتفاظ بـ {len(working_entries)} قناة.")
-
-# 4. تصنيف القنوات وتوزيعها على القوائم
-arabia_news_list = []
-kids_list = []
-nature_list = []
-christianity_list = []
-islamic_list = []
-countries_list = []
-
-for item in working_entries:
-    name = item['name']
-    name_lower = name.lower()
-    c_code = item['c_code']
-    categories = item['categories']
-    langs = item['langs']
-
     country_group = country_map.get(c_code, "🌐 OTHER")
     flag = country_group.split(" ")[0] if " " in country_group else "🌐"
 
+    name_lower = name.lower()
     has_arabic_script = any('\u0600' <= char <= '\u06FF' for char in name)
     has_non_arabic_tag = any(w in name_lower for w in non_arabic_exclude)
     is_arabic = (
@@ -169,10 +108,16 @@ for item in working_entries:
     is_christian = any(k in name_lower for k in christian_keywords)
     is_islamic = any(k in name_lower for k in islamic_keywords)
 
-    def format_line(group_name):
-        return f'#EXTINF:-1 group-title="{group_name}" tvg-logo="{item["logo"]}" tvg-id="{item["ch_id"]}",{name} {flag}\n{item["vlc_opts"]}{item["url"]}\n'
+    # صيغة متوافقة تماماً مع كودك الأول الأصلي
+    vlc_opts = ""
+    if s.get('user_agent'):
+        vlc_opts += f'#EXTVLCOPT:http-user-agent={s["user_agent"]}\n'
+    if s.get('referrer'):
+        vlc_opts += f'#EXTVLCOPT:http-referrer={s["referrer"]}\n'
 
-    # التوزيع حسب الأولوية المطلوبة
+    def format_line(group_name):
+        return f'#EXTINF:-1 group-title="{group_name}" tvg-logo="{logo}" tvg-id="{ch_id}",{name} {flag}\n{vlc_opts}{stream_url}\n'
+
     if is_christian and is_arabic:
         christianity_list.append(format_line("🇻🇦 Christianity"))
     elif (is_islamic or (is_religious and not is_christian)) and is_arabic:
@@ -186,12 +131,12 @@ for item in working_entries:
     else:
         countries_list.append((country_group, format_line(country_group)))
 
-# 5. ترتيب قوائم الأطفال والأخبار العربية والدول
+# ترتيب القوائم
 arabia_news_list.sort(key=lambda x: (x[0], x[1]))
 kids_list.sort(key=lambda x: (x[0], x[1]))
 countries_list.sort(key=lambda x: x[0])
 
-# 6. حفظ الملف النهائي
+# حفظ الملف النهائي
 output_file = "playlist.m3u"
 with open(output_file, "w", encoding="utf-8") as f:
     f.write('#EXTM3U x-generator="https://m3u4u.com"\n')
@@ -202,4 +147,4 @@ with open(output_file, "w", encoding="utf-8") as f:
     f.writelines(islamic_list)
     f.writelines([x[1] for x in countries_list])
 
-print("تم إنشاء ملف playlist.m3u بنجاح!")
+print(f"تم إنشاء الملف بنجاح بإجمالي {len(seen_urls)} قناة.")
