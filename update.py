@@ -30,7 +30,7 @@ for fd in feeds:
         if fd.get('is_main'):
             feed_langs[(ch_id, None)] = langs
 
-# استبعاد قنوات البالغين وقنوات الولايات المتحدة (US) فقط مع الحفاظ على هنغاريا وباقي الدول
+# استبعاد قنوات البالغين وقنوات الولايات المتحدة (US) فقط
 channel_map = {
     ch['id']: ch for ch in channels
     if not ch.get('is_nsfw', False) and ch.get('country') != 'US'
@@ -56,12 +56,18 @@ def get_country_rank(code):
 # الكلمات المفتاحية للتصنيفات
 nature_keywords = ('discovery', 'animal', 'bbc earth', 'nat geo', 'national geographic', 'nature', 'wildlife')
 arabic_news_keywords = ('arabic', 'arabi', 'jazeera', 'arabiya', 'hadath', 'asharq', 'alaraby', 'sky news arabia', 'almayadeen', 'alghad')
+
+# كلمات مفتاحية شاملة للقنوات المسيحية (بما فيها كوجي وغيرها) لنقلها إلى قائمة Christianity
 christian_keywords = (
-    'sat-7', 'sat7', 'aghapy', 'ctv', 'me sat', 'mesat', 'alfady', 'al karma', 'alkarma',
-    'alhorreya', 'miracle', 'logos', 'nour sat', 'noursat', 'nour el', 'nour al', 'tele lumiere',
-    'charity tv', 'suboro', 'suryoyo', 'maronite', 'coptic', 'الكرمة', 'أغابي', 'سات 7',
-    'الحرية', 'المعجزة', 'نورسات', 'نور القداس', 'نور الشرق', 'تيلي لوميار', 'لوجوس', 'الفادي', 'مارونية', 'قبطية', 'مسيحية'
+    'koogi', 'كوجي', 'sat-7', 'sat7', 'aghapy', 'ctv', 'me sat', 'mesat', 'alfady',
+    'al karma', 'alkarma', 'alhorreya', 'al horreya', 'miracle', 'logos', 'nour sat',
+    'noursat', 'nour el', 'nour al', 'tele lumiere', 'charity tv', 'suboro', 'suryoyo',
+    'maronite', 'coptic', 'christ', 'jesus', 'gospel', 'church', 'orthodoxy', 'orthodox',
+    'catholic', 'evangel', 'good shepherd', 'الكرمة', 'أغابي', 'سات 7', 'الحرية',
+    'المعجزة', 'نورسات', 'نور القداس', 'نور الشرق', 'تيلي لوميار', 'لوجوس', 'الفادي',
+    'مارونية', 'قبطية', 'مسيحية', 'المسيح', 'الإنجيل', 'الكنيسة', 'الراعي الصالح'
 )
+
 islamic_keywords = (
     'quran', 'sunna', 'sunnah', 'makkah', 'mecca', 'madinah', 'iqraa', 'resala', 'alresalah',
     'majd', 'almajd', 'nada', 'rahma', 'nas', 'manar', 'almanar', 'kawthar', 'alkawthar',
@@ -70,6 +76,7 @@ islamic_keywords = (
     'المجد', 'الندى', 'الرحمة', 'الناس', 'المنار', 'الكوثر', 'الأنوار', 'كربلاء', 'أهل البيت',
     'فدك', 'الإمام', 'الحسين', 'هدهد', 'طه', 'إسلامية'
 )
+
 non_arabic_exclude = ('bangla', 'urdu', 'english', 'french', 'persian', 'farsi', 'turkish', 'indonesian', 'malay')
 
 arabia_news_list = []
@@ -77,6 +84,8 @@ kids_list = []
 nature_list = []
 christianity_list = []
 islamic_list = []
+hungary_list = []
+czech_list = []
 countries_list = []
 seen_urls = set()
 
@@ -126,6 +135,7 @@ for s in streams:
     def format_line(group_name):
         return f'#EXTINF:-1 group-title="{group_name}" tvg-logo="{logo}" tvg-id="{ch_id}"{televizo_attrs},{clean_name} {flag}\n{vlc_opts}{stream_url}\n'
 
+    # التوزيع حسب الأولوية (فحص المسيحية أولاً لمنع دخولها في قائمة Islamic)
     if is_christian and is_arabic:
         christianity_list.append(format_line("🇻🇦 Christianity"))
     elif (is_islamic or (is_religious and not is_christian)) and is_arabic:
@@ -136,6 +146,10 @@ for s in streams:
         kids_list.append((get_country_rank(c_code), c_code, format_line("🐱 kids")))
     elif 'documentary' in categories or any(k in name_lower for k in nature_keywords):
         nature_list.append(format_line("🌍 nature"))
+    elif c_code == 'HU':
+        hungary_list.append(format_line(country_group))
+    elif c_code == 'CZ':
+        czech_list.append(format_line(country_group))
     else:
         countries_list.append((country_group, format_line(country_group)))
 
@@ -144,7 +158,7 @@ arabia_news_list.sort(key=lambda x: (x[0], x[1]))
 kids_list.sort(key=lambda x: (x[0], x[1]))
 countries_list.sort(key=lambda x: x[0])
 
-# حفظ الملف النهائي
+# حفظ الملف النهائي بالترتيب المطلوب (هنغاريا والتشيك بعد Islamic مباشرة)
 output_file = "playlist.m3u"
 with open(output_file, "w", encoding="utf-8") as f:
     f.write('#EXTM3U x-generator="https://m3u4u.com"\n')
@@ -153,6 +167,8 @@ with open(output_file, "w", encoding="utf-8") as f:
     f.writelines(nature_list)
     f.writelines(christianity_list)
     f.writelines(islamic_list)
+    f.writelines(hungary_list)
+    f.writelines(czech_list)
     f.writelines([x[1] for x in countries_list])
 
-print(f"تم إنشاء الملف بنجاح بإجمالي {len(seen_urls)} قناة من iptv-org.")
+print(f"تم إنشاء الملف بنجاح بإجمالي {len(seen_urls)} قناة.")
