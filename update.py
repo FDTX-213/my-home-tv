@@ -1,6 +1,9 @@
 import requests
 
-base = "https://github.io"
+# تركيب الرابط الكامل لتجنب تقصيره
+domain = "iptv-org.github.io"
+base = "https://" + domain + "/api"
+
 channels = requests.get(f"{base}/channels.json").json()
 streams = requests.get(f"{base}/streams.json").json()
 logos = requests.get(f"{base}/logos.json").json()
