@@ -1853,6 +1853,8 @@ https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 group-title="🇻🇦 Christianity" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png" tvg-id="CopticTV.eg",Coptic TV 🇪🇬
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
+#EXTINF:-1 group-title="🇻🇦 Christianity" tvg-logo="https://i.imgur.com/zojMTP9.png" tvg-id="KoogiTV.eg",Koogi TV 🇪🇬
+https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇻🇦 Christianity" tvg-logo="https://i.imgur.com/rc68GZJ.png" tvg-id="MiracleChannel.se",Miracle TV 🇸🇪
 https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 group-title="🇻🇦 Christianity" tvg-logo="https://i.imgur.com/dF4Mvts.png" tvg-id="NourAlKoddass.lb",Nour Al Koddas 🇱🇧
@@ -1981,8 +1983,6 @@ https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/OyMxcRG.png" tvg-id="KolalnasTV.ps",Kolalnas TV 🇵🇸
 https://htvint.mada.ps/kolalnas/index.m3u8
-#EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/zojMTP9.png" tvg-id="KoogiTV.eg",Koogi TV 🇪🇬
-https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/naVEZtj.png" tvg-id="KTVAlQurain.kw",KTV Al Qurain 🇰🇼
 https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/hqEbc49.png" tvg-id="KTVEthraa.kw",KTV Ethraa 🇰🇼
@@ -2041,6 +2041,533 @@ https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.mpd
 https://tip.stream.tanasuh.tv:4434/live/smil:tanasuhtv.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/u02FSgI.png" tvg-id="ThaqalaynTV.tr",Althaqalayn TV 🇹🇷
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/CnUhAlK.png" tvg-id="7TV.hu",TV7 Bekescsaba 🇭🇺
+https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/04fCzHl.png" tvg-id="16tvBudapest.hu",16tv Budapest 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/W6jg8iM.png" tvg-id="AlfoldTV.hu",Alföld TV 🇭🇺
+https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/C43Cc9N.png" tvg-id="ApostolTV.hu",Apostol TV 🇭🇺
+https://live.apostoltv.hu/live/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uAaQDr6.png" tvg-id="Arena4.hu",Arena4 🇭🇺
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/85sIvrX.png" tvg-id="ATV.hu",ATV 🇭🇺
+https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/85sIvrX.png" tvg-id="ATV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",ATV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/85sIvrX.png" tvg-id="ATV.hu",ATV 🇭🇺
+https://stream.atv.hu/atvlive/atvstream_2_aac/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/JINE5xS.png" tvg-id="ATVSpirit.hu",ATV Spirit 🇭🇺
+https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/JINE5xS.png" tvg-id="ATVSpirit.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",ATV Spirit 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-id="AXNSpin.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" http-referrer="https://ritsatv.ru/",AXN Spin Poland 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://ritsatv.ru/
+https://polska.hach.workers.dev/14847.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-id="AXNSpin.hu",AXN Spin 🇭🇺
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-id="AXNSpin.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" http-referrer="https://cool-tv.net/",AXN Spin 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+#EXTVLCOPT:http-referrer=https://cool-tv.net/
+https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/cyReGWh.png" tvg-id="BajaiTV.hu",Bajai TV 🇭🇺
+https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png" tvg-id="BalatonTV.hu",Balaton TV 🇭🇺
+https://stream.iptvservice.eu/hls/balatontv.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/3H3Ct9f.png" tvg-id="BerenteTV.hu",Berente TV 🇭🇺
+https://stream.streaming4u.hu/BerenteTV/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/0PKqn3V.png" tvg-id="BTV.hu",Bábolnai TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/CqqWtzo.png" tvg-id="BudapestEuropaTelevizio.hu",Budapest Európa Televízió 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/u0AKhzj.png" tvg-id="CityTV.hu",City TV 🇭🇺
+https://citytv.hu/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/rXJtthd.png" tvg-id="CoolTV.hu",Cool TV 🇭🇺
+http://141.94.193.53/Cool_HD/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/vVOEYuj.png" tvg-id="CsurgoTV.hu",Csurgo TV 🇭🇺
+https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/vVOEYuj.png" tvg-id="CsurgoTV.hu",Csurgó TV 🇭🇺
+http://79.120.178.90:1935/csurgotv/csurgolive/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/vVOEYuj.png" tvg-id="CsurgoTV.hu",Csurgó TV 🇭🇺
+https://5cd03f21c7193.streamlock.net/csurgotv/csurgolive/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/0P7QHde.png" tvg-id="DaruTV.hu",Daru TV 🇭🇺
+https://5cd03f21c7193.streamlock.net/darutv/darutvlive/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/aAcORTL.png" tvg-id="DikhTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Dikh TV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/dikh/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/xKJoN8L.png" tvg-id="DSTV.hu",DSTV 🇭🇺
+http://79.120.178.90:1935/dstv/dstvlive/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/YSpqmSO.png" tvg-id="DTV.hu",DTV 🇭🇺
+http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/oPbsSlp.png" tvg-id="Duna.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Duna 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/duna_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uOBQJZS.png" tvg-id="DunaWorld.hu",Duna World HD 🇭🇺
+http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uOBQJZS.png" tvg-id="DunaWorld.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Duna World 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/duna_world_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/yhMhvPq.png" tvg-id="EgykerTV.hu",Elsö Kerület TV 🇭🇺
+https://iptv01.eurocable.co.hu/EC-EGYKERTVHD/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/OCZ8CfK.png" tvg-id="ESTV.hu",ESTV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay01/HDE032.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/OCZ8CfK.png" tvg-id="ESTV.hu",ESTV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/LdsRz2E.png" tvg-id="EWTNBonumTV.hu",EWTN/Bonum TV 🇭🇺
+https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://www.fehervartv.hu/css/img/icon-1-2.png" tvg-id="FehervarTV.hu",Fehérvár TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/AF4Sz8Z.png" tvg-id="FEM3.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",FEM3 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/X5N8CHf.png" tvg-id="Film4.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Film4 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/film4_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-id="FilmCafe.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Film Cafe 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/film_cafe/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-id="FilmCafe.hu",Film Cafe Romania 🇭🇺
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-id="FilmCafe.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" http-referrer="https://cool-tv.net/",Film Cafe Romania 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+#EXTVLCOPT:http-referrer=https://cool-tv.net/
+https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/crhsomk.png" tvg-id="FilmMania.hu",Film Mania Romania 🇭🇺
+https://live.colatvromania.com/filmmania/manifest
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/OWqzJyy.png" tvg-id="FilmPlus.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Film+ 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/PLhh0Ps.png" tvg-id="FIXTV.hu",Fix TV 🇭🇺
+https://fixhd.tv:8082/fix/1080i/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-id="FoodNetwork.hu",Food Network 🇭🇺
+http://88.212.7.14/live/fn_hungary/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/fTG99xh.png" tvg-id="Galaxy4.hu",Galaxy4 🇭🇺
+https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/PJ4c4jq.png" tvg-id="GloboTV.hu",Globo TV 🇭🇺
+https://stream.streaming4u.hu/GloboTV/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/TeK6Pzb.png" tvg-id="GolyaTV.hu",Gólya TV 🇭🇺
+https://stream.streaming4u.hu/GolyaTV/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.ibb.co/qJN7Qh2/gran-kicsi.png" tvg-id="GranTV.hu",Gran TV 🇭🇺
+https://stream.medialive.hu/gran/grantvlive/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/RHgaPCk.png" tvg-id="GyongyosiTV.hu",Gyongyosi TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/RHgaPCk.png" tvg-id="GyongyosiTV.hu",Gyöngyösi TV 🇭🇺
+https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/x8shi7l.png" tvg-id="HalomTV.hu",Halom TV 🇭🇺
+rtmp://212.92.13.108/live/livestream1
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://play-lh.googleusercontent.com/uBasB1USS1zI0tdHUbhUg356TwmworMA5P_7UGnhvg3z6LXX6n1bEk7Qj3cE3-yuToA" tvg-id="HangulatTV.hu",Hangulat TV 🇭🇺
+https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/JiWBsLQ.png" tvg-id="HBO2CentralEurope.hu",HBO 2 Central Europe HD 🇭🇺
+http://141.94.193.53/HBO2_HD/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-id="HBO3CentralEurope.hu",HBO 3 Central Europe HD 🇭🇺
+http://141.94.193.53/HBO3_HD/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-id="HBOCentralEurope.hu",HBO Central Europe HD 🇭🇺
+http://141.94.193.53/HBO_HD/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/t5bw1J1.png" tvg-id="HegyvidekTV.hu",Hegyvidek TV 🇭🇺
+https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/t5bw1J1.png" tvg-id="HegyvidekTV.hu",Hegyvidek Tv Budapest 🇭🇺
+https://tv.hegyvidek.hu/stream_mpeg.flv
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/9vPTuBf.png" tvg-id="HetiTV.hu",Heti TV 🇭🇺
+http://213.163.13.122:1559/udp/239.1.10.54:2000
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/zuWQKDm.png" tvg-id="HeviziTV.hu",Hévízi TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KMcR9z9.png" tvg-id="HGTV.hu",HGTV 🇭🇺
+http://88.212.7.14/live/hgtv_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/xmIUDRN.png" tvg-id="HirTV.hu",Hir TV 🇭🇺
+https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/p9YFnpw.png" tvg-id="IzauraTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Izaura TV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/izaura/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/bsDN0lH.png" tvg-id="JaszsagiTersegiTV.hu",Jászsági Térségi TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/wLawFVP.png" tvg-id="JockyTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Jocky TV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/jocky/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/l02znlE.png" tvg-id="KanizsaTV.hu",Kanizsa TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ZMrj2C5.png" tvg-id="KaposTV.hu",Kapos TV 🇭🇺
+https://cloudfront63.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/QcrVj3Q.png" tvg-id="KarcagTV.hu",Karcag TV 🇭🇺
+https://cloudfront41.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/yxwrX2N.png" tvg-id="KecskemetiTV.hu",Kecskemeti TV 🇭🇺
+http://rtmp1.40e.hu:8000/live/ktv.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/yxwrX2N.png" tvg-id="KecskemetiTV.hu",Kecskemeti TV 🇭🇺
+https://eurobioinvest.hu:444/live/ktv.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/Y74Mve1.png" tvg-id="KiskorosTV.hu",Kiskőrös TV 🇭🇺
+https://5cd03f21c7193.streamlock.net/kiskorostv/korostvlive/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/DifVZkz.png" tvg-id="KomaromiTelevizio.hu",Komáromi Televízió 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/dnITSUz.png" tvg-id="KomlosTV.hu",Komlós TV 🇭🇺
+https://stream.streaming4u.hu/KomlosTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/Hf122ZD.png" tvg-id="LiceumTV.hu",Liceum TV 🇭🇺
+http://193.225.32.62:8890/live.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/3znYv1N.png" tvg-id="LifeTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Life TV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/lifetv/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/IGajR6G.png" tvg-id="Loversenykozvetites.hu",Lóverseny közvetítés 🇭🇺
+http://87.229.103.60:1935/liverelay/loverseny2.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/r4tgKZK.png" tvg-id="M1.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",M1 HD 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/B0nYT0l.png" tvg-id="M2.hu",M2 🇭🇺
+http://88.212.7.14/live/m2_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/TQ4uJZk.png" tvg-id="M4Sport.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",M4 Sport 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/TQ4uJZk.png" tvg-id="M4Sport.hu",M4 Sport 🇭🇺
+http://88.212.7.14/live/m4_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/y21wFd0.png" tvg-id="M5.hu",M5 🇭🇺
+http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/cXajs8V.png" tvg-id="MagyarMoziTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Magyar Mozi TV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/mozi/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/PF3BP4X.png" tvg-id="MakoiVarosiTelevizio.hu",Makói Városi 🇭🇺
+http://makomedia.mikrohalo.hu/hls/makotv.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hzexBLX.png" tvg-id="Match4.hu",Match4 🇭🇺
+http://141.94.193.53/Match4_HD/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009" tvg-id="MAX4.hu",MAX4 🇭🇺
+http://141.94.193.53/MAX4_HD/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/2zCOXmH.png" tvg-id="MezokovesdiTelevizio.hu",Mezőkövesdi Televízió 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/mezokovesdvtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/yT0RmKi.png" tvg-id="MoraNetTV.hu",Móra-Net TV 🇭🇺
+https://stream.moranettv.hu/live/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Moziklub.svg/1920px-Moziklub.svg.png" tvg-id="Moziklub.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Moziklub 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/moziklub_atk/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/LtCnPFJ.png" tvg-id="MoziPlus.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Mozi+ 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/mozi_plusz/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/NMifecQ.png" tvg-id="Moziverzum.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Moziverzum 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/moziverzum/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://musicplustv.hu/assets/musicplus-logo-smooth.svg" tvg-id="MusicPlusTV.hu",MusicPlus TV 🇭🇺
+http://88.212.7.14/live/music_plus/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/kmQ5vYC.png" tvg-id="MuzsikaTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Muzsika TV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/P0fxUH5.png" tvg-id="OroszlanyiVarosiTelevizio.hu",Oroszlányi Városi Televízió 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-id="OrszaggyulesOGYplenaris.hu",Országgyűlés (Plenáris) 🇭🇺
+http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-id="OrszaggyulesOGYplenaris.hu",Országgyűlés (Plenáris) 🇭🇺
+https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-id="OrszaggyulesOGYTAB.hu",Országgyűlés (Törvényalkotási bizottság) 🇭🇺
+http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-id="OrszaggyulesOGYTAB.hu",Országgyűlés (Törvényalkotási bizottság) 🇭🇺
+https://tab.parlament.hu:446/edgelive/smil:mkogytab.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" tvg-id="OxygenMusic.hu",Oxygen Music 🇭🇺
+https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/t0Aq3UD.png" tvg-id="OzdiVarosiTV.hu",Ózdi Városi TV 🇭🇺
+http://stream.nmih.hu:7980/live.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/eSNF9qt.png" tvg-id="OzoneTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Ozone TV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/ozone/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/tXcy50t.png" tvg-id="PaxTV.hu",Pax TV 🇭🇺
+http://213.163.13.122:1559/udp/239.1.10.10:2000
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/5L01wRi.png" tvg-id="PilisTV.hu",PilisTV 🇭🇺
+https://stream.streaming4u.hu/PilisTV/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/VvZEP4s.png" tvg-id="Prime.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Prime 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/prime/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/eKXPBFb.png" tvg-id="PVTV.hu",Putnok Városi TV 🇭🇺
+http://78.47.126.198:5080/LiveApp/streams/902003217052313577741820.m3u8?token=null
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/n39a2DT.png" tvg-id="RakosmenteTV.hu",Rákosmente TV 🇭🇺
+http://rakosmentetv.hu:8080/hls/rmtv.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/VXPpukf.png" tvg-id="RegioPluszTV.hu",RégióPlusz TV 🇭🇺
+https://stream.streaming4u.hu/RegioPluszTV/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ruRshE1.png" tvg-id="RTL.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",RTL 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/PwbLDUQ.png" tvg-id="RTLGold.hu",RTL Gold 🇭🇺
+https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/c4Hhhzs.png" tvg-id="RTLHarom.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",RTL Harom 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/IVv0qrI.png" tvg-id="RTLKetto.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",RTL Ketto 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/RTL_Otthon.svg/1920px-RTL_Otthon.svg.png" tvg-id="RTLOtthon.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",RTL Otthon 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/rtl_otthon_atk/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.ibb.co/GTPs9Xy/9068.png" tvg-id="SIXOTV.hu",SIXO TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay01/HDE038.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/qDNRgSQ.png" tvg-id="SlagerTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Slager TV 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ihdk45P.png" tvg-id="SoltvadkertiTelevizio.hu",Soltvadkerti Televízió 🇭🇺
+http://79.120.178.90:1935/soltvadkerttv/soltvlive/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Sorozatklub.svg/1920px-Sorozatklub.svg.png" tvg-id="Sorozatklub.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Sorozatklub 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/sorozatklub_atk/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KsxWZIw.png" tvg-id="SorozatPlus.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Sorozat+ 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/VaVi65F.png" tvg-id="SpektrumHome.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Spektrum Home 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/spektrum_home_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/pbk8c4x.png" tvg-id="Spiler1.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Spiler 1 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/spiler1/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/1e0VsVH.png" tvg-id="Spiler2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Spiler 2 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/spiler2/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-id="Sport1.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Sport 1 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/sport1_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-id="Sport2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Sport 2 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/sport2_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/Story4_CZ_2026.svg/revision/latest?cb=20260905012248" tvg-id="Story4.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Story4 Czechia 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/story_4_cze_atk/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/Story4_CZ_2026.svg/revision/latest?cb=20260905012248" tvg-id="Story4.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Story4 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/JCu1u2v.png" tvg-id="SuperTV2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Super TV2 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ilRmZtF.png" tvg-id="SzecsenyTV.hu",Szécsény TV 🇭🇺
+http://iptv.eurocable.co.hu/EC-SZECSENYTVHD/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/Eiab9MP.png" tvg-id="SzolnokTV.hu",Szolnok TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/skXYntc.png" tvg-id="TataiTV.hu",Tatai TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/T8ueztB.png" tvg-id="TelePaks.hu",TelePaks 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-id="TheFishingHuntingChannel.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",The Fishing & Hunting Channel HD 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/fishing_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-id="TheFishingHuntingChannel.hu",The Fishing & Hunting Channel 🇭🇺
+http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/Q2bShnh.png" tvg-id="TiszaTV.hu",Tisza TV 🇭🇺
+https://www.tiszatv.hu/onlinetv/tiszatv_1.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-id="TLC.hu",TLC 🇭🇺
+http://88.212.7.14/live/tlc_hungary/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/Travel_Channel_2D_2014.svg/revision/latest?cb=20180112215118" tvg-id="TravelChannel.hu",Travel Channel 🇭🇺
+http://88.212.7.14/live/travel_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/P4hxWVZ.png" tvg-id="TrimedioTV.hu",Trimedio TV 🇭🇺
+https://stream.streaming4u.hu/TriMedioTV/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/TV2_2008.svg/960px-TV2_2008.svg.png" tvg-id="TV2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV2 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/B02hbcV.png" tvg-id="TV2Comedy.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV2 Comedy 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/tv2_comedy/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/8GFj3XP.png" tvg-id="TV2Sef.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV2 Sef 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/cjypCfu.png" tvg-id="TV4.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV4 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/97xpqt0.png" tvg-id="TVBudakalasz.hu",TV Budakalasz 🇭🇺
+https://stream.streaming4u.hu/TVBudakalasz/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/GUVW073.png" tvg-id="TVEger.hu",TV Eger 🇭🇺
+http://stream.tveger.hu:8010/live.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/2LE8xSW.png" tvg-id="TVKeszthely.hu",TV Keszthely 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KLpZIS6.png" tvg-id="TVPaprika.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",TV Paprika 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.7.14/live/parpika_hun/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/kzzYLdj.png" tvg-id="TVSzentendre.hu",TV Szentendre 🇭🇺
+https://stream.streaming4u.hu/TVSzentendre/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/WOEqdmx.png" tvg-id="VasarhelyiTelevizio.hu",Vásárhelyi Televízió 🇭🇺
+https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/lEAhKPa.png" tvg-id="Viasat2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Viasat2 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/viasat2/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ehx7R3A.png" tvg-id="Viasat3.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Viasat 3 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/viasat3/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/kypSbFX.png" tvg-id="Viasat6.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Viasat 6 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/viasat6/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/9krKKgU.png" tvg-id="VolgyhidTV.hu",Völgyhíd TV 🇭🇺
+https://5cd03f21c7193.streamlock.net/volgyhidtv/mediakft/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/IoHyW7w.png" tvg-id="VTVFuzesabony.hu",VTV Füzesabony 🇭🇺
+https://stream.nmih.hu:7962/live.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/x8jstsh.png" tvg-id="VTVMor.hu",VTV Mór 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/morvtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/vysX07C.png" tvg-id="WilliamsTV.hu",Williams TV 🇭🇺
+http://79.120.178.90:1935/williams/williamstv/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.ibb.co/hH2KF6W/4792.png" tvg-id="XVTV.hu",XV TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/MLVPf0i.png" tvg-id="ZalaegerszegiTV.hu",Zalaegerszegi TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/xGUlF78.png" tvg-id="Zenebutik.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Zenebutik 🇭🇺
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/zenebutik/index.m3u8
+#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/wPqCtwR.png" tvg-id="ZugloTV.hu",Zuglo TV 🇭🇺
+https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://web02.antik.sk/assets/img/channels/59cd3407a28c122f4abbc7b01eff7a0c.svg" tvg-id="Ballcasterz.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Ballcasterz 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Logo-krimi-barrandov-color.svg/960px-Logo-krimi-barrandov-color.svg.png" tvg-id="BarrandovKrimi.cz",Barrandov Krimi 🇨🇿
+https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" tvg-id="Cinemax2.cz",Cinemax 2 🇨🇿
+http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" tvg-id="Cinemax2.cz",Cinemax 2 Romania 🇨🇿
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-id="Cinemax.cz",Cinemax 🇨🇿
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-id="Cinemax.cz",Cinemax Romania 🇨🇿
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/elZyUjX.png" tvg-id="CNNPrimaNews.cz",CNN Prima News 🇨🇿
+http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/%C4%8CT1_logo_2012.svg/960px-%C4%8CT1_logo_2012.svg.png" tvg-id="CT1.cz",ČT 1 🇨🇿
+http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/%C4%8CT24_logo.png/960px-%C4%8CT24_logo.png" tvg-id="CT24.cz",ČT24 🇨🇿
+http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/%C4%8CT24_logo.png/960px-%C4%8CT24_logo.png" tvg-id="CT24.cz",CT24 🇨🇿
+https://dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" tvg-id="CTSport.cz",ČT Sport 🇨🇿
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-id="CurrentTimeTV.cz",Настоящее Время 🇨🇿
+https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-id="CurrentTimeTV.cz",Настоящее время 🇨🇿
+https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://web02.antik.sk/assets/img/channels/615631fb7d93832cdf7a2d85be336c4e.svg" tvg-id="DVTVExtra.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",DVTV Extra 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-id="ElektrikaTV.cz",Elektrika TV 🇨🇿
+https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/0o3zjC7.png" tvg-id="Eurosport4KCzechia.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Eurosport 4K Czechia 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/OBYuY3S.png" tvg-id="FilmPlus.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Film+ 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545" tvg-id="FoodNetwork.cz",Food Network 🇨🇿
+http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-id="GolfChannel.cz",Golf Channel 🇨🇿
+https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" tvg-id="HBO2.cz",HBO 2 🇨🇿
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202" tvg-id="HBO3.cz",HBO 3 🇨🇿
+http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924" tvg-id="HBO.cz",HBO 🇨🇿
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8e/HGTV_2015_Purple.svg/revision/latest?cb=20170704124303" tvg-id="HGTV.cz",HGTV 🇨🇿
+http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png" tvg-id="History2.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",History2 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_h2/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/AM8YtcV.png" tvg-id="JC1.cz",JČ1 🇨🇿
+https://stream.jc1.cz/hls/jc1.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/Hi8hZzl.png" tvg-id="Jihoceskatelevize.cz",Jihočeská televize 🇨🇿
+https://vysilani.zaktv.cz/broadcast/hls/jtv/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kino_Barrandov_logo.png/960px-Kino_Barrandov_logo.png" tvg-id="KinoBarrandov.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Kino Barrandov 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://web02.antik.sk/assets/img/channels/0d824abdc4c21ab5d35cf946847cedee.svg" tvg-id="KVIFFTV.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",KVIFF TV 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://antik.streaming.tivio.studio/channels/HC7JIqyyvQMl0mnqbbnI/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/deVHJKS.png" tvg-id="MnauTV.cz",Mňau TV 🇨🇿
+https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://musicboxclassic.com/music_box_classic_logo.png" tvg-id="MusicBoxClassic.cz",Music Box Classic 🇨🇿
+http://88.212.15.50/live/mb_classic/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" tvg-id="MusicBoxDance.cz",Music Box Dance 🇨🇿
+http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://musicboxhits.com/music_box_hits_logo.png" tvg-id="MusicBoxHits.cz",Music Box Hits 🇨🇿
+http://88.212.15.50/live/mb_hits/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://musicboxsexy.com/music_box_sexy_logo.png" tvg-id="MusicBoxSexy.cz",Music Box Sexy 🇨🇿
+http://88.212.15.50/live/mb_sexy/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" tvg-id="Ocko.cz",Óčko 🇨🇿
+https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" tvg-id="Ocko.cz",Óčko 🇨🇿
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/5rw9tWy.png" tvg-id="OckoBlack.cz",Ocko Black 🇨🇿
+https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/%C3%93%C4%8Dko_Expres_logo.png/960px-%C3%93%C4%8Dko_Expres_logo.png" tvg-id="OckoExpres.cz",Óčko Expres 🇨🇿
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" tvg-id="OckoGold.cz",Óčko Gold 🇨🇿
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" tvg-id="OckoGold.cz",Óčko Gold 🇨🇿
+https://ocko-live.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/%C3%93%C4%8Dko_Star_logo.png/960px-%C3%93%C4%8Dko_Star_logo.png" tvg-id="OckoStar.cz",Ocko Star 🇨🇿
+https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/TxLKSqL.png" tvg-id="PlzenTV.cz",Plzeň TV 🇨🇿
+https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pTJHIX1.png" tvg-id="PolarTV.cz",Polar TV 🇨🇿
+https://stream.polar.cz/polar/polarlive-1/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pTJHIX1.png" tvg-id="PolarTV.cz",Polar TV 🇨🇿
+https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Prima_2013.png/960px-Prima_2013.png" tvg-id="Prima.cz",Prima 🇨🇿
+http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Prima_Cool_logo_zelen%C3%A9.png/960px-Prima_Cool_logo_zelen%C3%A9.png" tvg-id="PrimaCool.cz",Prima Cool 🇨🇿
+http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Prima_Krimi.png/960px-Prima_Krimi.png" tvg-id="PrimaKrimi.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Prima Krimi 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_prima_krimi_cz/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Prima_Love_logo_2018.png/960px-Prima_Love_logo_2018.png" tvg-id="PrimaLove.cz",Prima Love 🇨🇿
+http://88.212.15.50/live/prima_love_cz_avc/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/ePrdyLi.png" tvg-id="PrimaMax.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Prima Max 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/XbwAwkp.png" tvg-id="PrimaShow.cz",Prima Show 🇨🇿
+http://88.212.15.50/live/test_prima_show_hevc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/69/Prima_Sport_%28Czech_Republic%29.svg/revision/latest?cb=20260728085614" tvg-id="PrimaSportCzechia.cz",Prima Sport Czechia 🇨🇿
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/ppqgNDA.png" tvg-id="PrimaStar.cz",Prima Star 🇨🇿
+http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/uNJqZ6p.png" tvg-id="PrimaZoom.cz",Prima Zoom 🇨🇿
+http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pyOjdZs.png" tvg-id="RetroMusicTV.cz",Retro Music Television 🇨🇿
+https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pyOjdZs.png" tvg-id="RetroMusicTV.cz",Retro Music TV 🇨🇿
+http://89.185.253.55/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pyOjdZs.png" tvg-id="RetroMusicTV.cz",RetroMusicTV 🇨🇿
+https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/hKdXwrW.png" tvg-id="SlagerMuzika.cz",Slager Muzika 🇨🇿
+https://stream-23.mazana.tv/slagrmuzika.m3u8s
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/0YjeWcq.png" tvg-id="SlagerOriginal.cz",Slager Original 🇨🇿
+https://stream-13.mazana.tv/slagroriginal.m3u8s
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/VaVi65F.png" tvg-id="SpektrumHome.cz",Spektrum Home 🇨🇿
+http://88.212.15.50/live/test_home_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-id="Sport1.cz",Sport1 HD 🇨🇿
+http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-id="Sport1.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",Sport1 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-id="Sport2.cz",Sport2 HD 🇨🇿
+http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-id="Sport2.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",Sport2 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_sport_2/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/opuhDX9.png" tvg-id="TelevizePrerov.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 OPR/132.0.0.0" http-referrer="https://tvprerov.cz/",Televize Prerov 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 OPR/132.0.0.0
+#EXTVLCOPT:http-referrer=https://tvprerov.cz/
+https://173.212.247.21/live/tvprerov.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/TpQ8PRb.png" tvg-id="TelevizeSeznam.cz",Televize Seznam 🇨🇿
+http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b1/TLC_%282021%29.svg/revision/latest?cb=20220703193228" tvg-id="TLC.cz",TLC 🇨🇿
+http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/e/e4/Travel_Channel_International_%282017%29.svg/revision/latest?cb=20250820081027" tvg-id="TravelChannel.cz",Travel Channel 🇨🇿
+http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Logo_TV_Barrandov.png/960px-Logo_TV_Barrandov.png" tvg-id="TVBarrandov.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV Barrandov 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_barrandov/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/8Xm3WSn.png" tvg-id="TVBrno1.cz",TV Brno 1 🇨🇿
+https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Noe-logo-2016.png/500px-Noe-logo-2016.png" tvg-id="TVNoe.cz",TV Noe 🇨🇿
+https://n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/chunks_dvr_timeshift-0-7200.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/p4FtFUl.png" tvg-id="TVNoePlus.cz",TV Noe+ 🇨🇿
+https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/chunks_dvr_timeshift-0-7200.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/NSabYyT.png" tvg-id="TVPaprika.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",TV Paprika 🇨🇿
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/cwlHDjh.png" tvg-id="UpNetwork.cz",Up Network 🇨🇿
+https://dash.antik.sk/live/test_upnetwork/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/ulfeIwM.png" tvg-id="UTV.cz",ÚTV 🇨🇿
+https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/4Wwptd3.png" tvg-id="VychodoceskaTV.cz",Východočeská TV 🇨🇿
+https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" tvg-id="WarnerTV.cz",Warner TV 🇨🇿
+http://88.212.15.50/live/warner_tv/index.m3u8
+#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/YxO60B1.png" tvg-id="YachtingTV.cz",Yachting TV 🇨🇿
+https://streams2.sofast.tv/vglive-sk-461164/index.m3u8
 #EXTINF:-1 group-title="🇦🇩 ANDORRA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png" tvg-id="AndorraTV.ad",Andorra TV 🇦🇩
 https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
 #EXTINF:-1 group-title="🇦🇪 UNITED ARAB EMIRATES" tvg-logo="https://i.imgur.com/hVNIwgE.png" tvg-id="AjmanTV.ae",Ajman TV 🇦🇪
@@ -6954,173 +7481,6 @@ https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
 https://sl2.sigmatv.com/hls/live.m3u8
 #EXTINF:-1 group-title="🇨🇾 CYPRUS" tvg-logo="https://i.ibb.co/tzQ3jCR/cropped-VOULI-TV-LOGO-HIGH-RESOLUTION-BLUE.png" tvg-id="VouliTV.cy",Vouli TV 🇨🇾
 https://dev.aftermind.xyz/edge-hls/unitrust/voulitv/index.m3u8?token=8TXWzhY3h6jrzqEqx
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://web02.antik.sk/assets/img/channels/59cd3407a28c122f4abbc7b01eff7a0c.svg" tvg-id="Ballcasterz.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Ballcasterz 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Logo-krimi-barrandov-color.svg/960px-Logo-krimi-barrandov-color.svg.png" tvg-id="BarrandovKrimi.cz",Barrandov Krimi 🇨🇿
-https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" tvg-id="Cinemax2.cz",Cinemax 2 🇨🇿
-http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" tvg-id="Cinemax2.cz",Cinemax 2 Romania 🇨🇿
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-id="Cinemax.cz",Cinemax 🇨🇿
-http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-id="Cinemax.cz",Cinemax Romania 🇨🇿
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/elZyUjX.png" tvg-id="CNNPrimaNews.cz",CNN Prima News 🇨🇿
-http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/%C4%8CT1_logo_2012.svg/960px-%C4%8CT1_logo_2012.svg.png" tvg-id="CT1.cz",ČT 1 🇨🇿
-http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/%C4%8CT24_logo.png/960px-%C4%8CT24_logo.png" tvg-id="CT24.cz",ČT24 🇨🇿
-http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/%C4%8CT24_logo.png/960px-%C4%8CT24_logo.png" tvg-id="CT24.cz",CT24 🇨🇿
-https://dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" tvg-id="CTSport.cz",ČT Sport 🇨🇿
-http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-id="CurrentTimeTV.cz",Настоящее Время 🇨🇿
-https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/hKo8ApU.png" tvg-id="CurrentTimeTV.cz",Настоящее время 🇨🇿
-https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://web02.antik.sk/assets/img/channels/615631fb7d93832cdf7a2d85be336c4e.svg" tvg-id="DVTVExtra.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",DVTV Extra 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/OLd5od5.png" tvg-id="ElektrikaTV.cz",Elektrika TV 🇨🇿
-https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/0o3zjC7.png" tvg-id="Eurosport4KCzechia.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Eurosport 4K Czechia 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/OBYuY3S.png" tvg-id="FilmPlus.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Film+ 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545" tvg-id="FoodNetwork.cz",Food Network 🇨🇿
-http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" tvg-id="GolfChannel.cz",Golf Channel 🇨🇿
-https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" tvg-id="HBO2.cz",HBO 2 🇨🇿
-http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202" tvg-id="HBO3.cz",HBO 3 🇨🇿
-http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924" tvg-id="HBO.cz",HBO 🇨🇿
-http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8e/HGTV_2015_Purple.svg/revision/latest?cb=20170704124303" tvg-id="HGTV.cz",HGTV 🇨🇿
-http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png" tvg-id="History2.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",History2 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_h2/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/AM8YtcV.png" tvg-id="JC1.cz",JČ1 🇨🇿
-https://stream.jc1.cz/hls/jc1.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/Hi8hZzl.png" tvg-id="Jihoceskatelevize.cz",Jihočeská televize 🇨🇿
-https://vysilani.zaktv.cz/broadcast/hls/jtv/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kino_Barrandov_logo.png/960px-Kino_Barrandov_logo.png" tvg-id="KinoBarrandov.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Kino Barrandov 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://web02.antik.sk/assets/img/channels/0d824abdc4c21ab5d35cf946847cedee.svg" tvg-id="KVIFFTV.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",KVIFF TV 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://antik.streaming.tivio.studio/channels/HC7JIqyyvQMl0mnqbbnI/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/deVHJKS.png" tvg-id="MnauTV.cz",Mňau TV 🇨🇿
-https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://musicboxclassic.com/music_box_classic_logo.png" tvg-id="MusicBoxClassic.cz",Music Box Classic 🇨🇿
-http://88.212.15.50/live/mb_classic/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" tvg-id="MusicBoxDance.cz",Music Box Dance 🇨🇿
-http://88.212.15.50/live/mb_dance/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://musicboxhits.com/music_box_hits_logo.png" tvg-id="MusicBoxHits.cz",Music Box Hits 🇨🇿
-http://88.212.15.50/live/mb_hits/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://musicboxsexy.com/music_box_sexy_logo.png" tvg-id="MusicBoxSexy.cz",Music Box Sexy 🇨🇿
-http://88.212.15.50/live/mb_sexy/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" tvg-id="Ocko.cz",Óčko 🇨🇿
-https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" tvg-id="Ocko.cz",Óčko 🇨🇿
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/5rw9tWy.png" tvg-id="OckoBlack.cz",Ocko Black 🇨🇿
-https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/%C3%93%C4%8Dko_Expres_logo.png/960px-%C3%93%C4%8Dko_Expres_logo.png" tvg-id="OckoExpres.cz",Óčko Expres 🇨🇿
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" tvg-id="OckoGold.cz",Óčko Gold 🇨🇿
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" tvg-id="OckoGold.cz",Óčko Gold 🇨🇿
-https://ocko-live.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/%C3%93%C4%8Dko_Star_logo.png/960px-%C3%93%C4%8Dko_Star_logo.png" tvg-id="OckoStar.cz",Ocko Star 🇨🇿
-https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/TxLKSqL.png" tvg-id="PlzenTV.cz",Plzeň TV 🇨🇿
-https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pTJHIX1.png" tvg-id="PolarTV.cz",Polar TV 🇨🇿
-https://stream.polar.cz/polar/polarlive-1/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pTJHIX1.png" tvg-id="PolarTV.cz",Polar TV 🇨🇿
-https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Prima_2013.png/960px-Prima_2013.png" tvg-id="Prima.cz",Prima 🇨🇿
-http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Prima_Cool_logo_zelen%C3%A9.png/960px-Prima_Cool_logo_zelen%C3%A9.png" tvg-id="PrimaCool.cz",Prima Cool 🇨🇿
-http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Prima_Krimi.png/960px-Prima_Krimi.png" tvg-id="PrimaKrimi.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Prima Krimi 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_prima_krimi_cz/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Prima_Love_logo_2018.png/960px-Prima_Love_logo_2018.png" tvg-id="PrimaLove.cz",Prima Love 🇨🇿
-http://88.212.15.50/live/prima_love_cz_avc/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/ePrdyLi.png" tvg-id="PrimaMax.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Prima Max 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/XbwAwkp.png" tvg-id="PrimaShow.cz",Prima Show 🇨🇿
-http://88.212.15.50/live/test_prima_show_hevc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/69/Prima_Sport_%28Czech_Republic%29.svg/revision/latest?cb=20260728085614" tvg-id="PrimaSportCzechia.cz",Prima Sport Czechia 🇨🇿
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/ppqgNDA.png" tvg-id="PrimaStar.cz",Prima Star 🇨🇿
-http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/uNJqZ6p.png" tvg-id="PrimaZoom.cz",Prima Zoom 🇨🇿
-http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pyOjdZs.png" tvg-id="RetroMusicTV.cz",Retro Music Television 🇨🇿
-https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pyOjdZs.png" tvg-id="RetroMusicTV.cz",Retro Music TV 🇨🇿
-http://89.185.253.55/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/pyOjdZs.png" tvg-id="RetroMusicTV.cz",RetroMusicTV 🇨🇿
-https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/hKdXwrW.png" tvg-id="SlagerMuzika.cz",Slager Muzika 🇨🇿
-https://stream-23.mazana.tv/slagrmuzika.m3u8s
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/0YjeWcq.png" tvg-id="SlagerOriginal.cz",Slager Original 🇨🇿
-https://stream-13.mazana.tv/slagroriginal.m3u8s
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/VaVi65F.png" tvg-id="SpektrumHome.cz",Spektrum Home 🇨🇿
-http://88.212.15.50/live/test_home_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-id="Sport1.cz",Sport1 HD 🇨🇿
-http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-id="Sport1.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",Sport1 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-id="Sport2.cz",Sport2 HD 🇨🇿
-http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-id="Sport2.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",Sport2 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_sport_2/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/opuhDX9.png" tvg-id="TelevizePrerov.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 OPR/132.0.0.0" http-referrer="https://tvprerov.cz/",Televize Prerov 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 OPR/132.0.0.0
-#EXTVLCOPT:http-referrer=https://tvprerov.cz/
-https://173.212.247.21/live/tvprerov.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/TpQ8PRb.png" tvg-id="TelevizeSeznam.cz",Televize Seznam 🇨🇿
-http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b1/TLC_%282021%29.svg/revision/latest?cb=20220703193228" tvg-id="TLC.cz",TLC 🇨🇿
-http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/e/e4/Travel_Channel_International_%282017%29.svg/revision/latest?cb=20250820081027" tvg-id="TravelChannel.cz",Travel Channel 🇨🇿
-http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Logo_TV_Barrandov.png/960px-Logo_TV_Barrandov.png" tvg-id="TVBarrandov.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV Barrandov 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_barrandov/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/8Xm3WSn.png" tvg-id="TVBrno1.cz",TV Brno 1 🇨🇿
-https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Noe-logo-2016.png/500px-Noe-logo-2016.png" tvg-id="TVNoe.cz",TV Noe 🇨🇿
-https://n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/chunks_dvr_timeshift-0-7200.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/p4FtFUl.png" tvg-id="TVNoePlus.cz",TV Noe+ 🇨🇿
-https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/chunks_dvr_timeshift-0-7200.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/NSabYyT.png" tvg-id="TVPaprika.cz" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",TV Paprika 🇨🇿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/cwlHDjh.png" tvg-id="UpNetwork.cz",Up Network 🇨🇿
-https://dash.antik.sk/live/test_upnetwork/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/ulfeIwM.png" tvg-id="UTV.cz",ÚTV 🇨🇿
-https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/4Wwptd3.png" tvg-id="VychodoceskaTV.cz",Východočeská TV 🇨🇿
-https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" tvg-id="WarnerTV.cz",Warner TV 🇨🇿
-http://88.212.15.50/live/warner_tv/index.m3u8
-#EXTINF:-1 group-title="🇨🇿 CZECH REPUBLIC" tvg-logo="https://i.imgur.com/YxO60B1.png" tvg-id="YachtingTV.cz",Yachting TV 🇨🇿
-https://streams2.sofast.tv/vglive-sk-461164/index.m3u8
 #EXTINF:-1 group-title="🇩🇪 GERMANY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" tvg-id="3sat.de",3sat 🇩🇪
 https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
 #EXTINF:-1 group-title="🇩🇪 GERMANY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png" tvg-id="3sat.de",3sat 🇩🇪
@@ -12161,366 +12521,6 @@ https://5790d294af2dc.streamlock.net/8124/8124/playlist.m3u8
 https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8
 #EXTINF:-1 group-title="🇭🇹 HAITI" tvg-logo="https://i.imgur.com/zee6sWn.png" tvg-id="TVPanou.ht",TV Panou 🇭🇹
 http://tvpanoucom.srfms.com:1935/tvpanoucom/livestream/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/CnUhAlK.png" tvg-id="7TV.hu",TV7 Bekescsaba 🇭🇺
-https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/04fCzHl.png" tvg-id="16tvBudapest.hu",16tv Budapest 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/W6jg8iM.png" tvg-id="AlfoldTV.hu",Alföld TV 🇭🇺
-https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/C43Cc9N.png" tvg-id="ApostolTV.hu",Apostol TV 🇭🇺
-https://live.apostoltv.hu/live/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uAaQDr6.png" tvg-id="Arena4.hu",Arena4 🇭🇺
-http://88.212.7.14/live/arena4/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/85sIvrX.png" tvg-id="ATV.hu",ATV 🇭🇺
-https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/85sIvrX.png" tvg-id="ATV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",ATV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/85sIvrX.png" tvg-id="ATV.hu",ATV 🇭🇺
-https://stream.atv.hu/atvlive/atvstream_2_aac/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/JINE5xS.png" tvg-id="ATVSpirit.hu",ATV Spirit 🇭🇺
-https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/JINE5xS.png" tvg-id="ATVSpirit.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",ATV Spirit 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-id="AXNSpin.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" http-referrer="https://ritsatv.ru/",AXN Spin Poland 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://ritsatv.ru/
-https://polska.hach.workers.dev/14847.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-id="AXNSpin.hu",AXN Spin 🇭🇺
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uVFenKm.png" tvg-id="AXNSpin.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" http-referrer="https://cool-tv.net/",AXN Spin 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/cyReGWh.png" tvg-id="BajaiTV.hu",Bajai TV 🇭🇺
-https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png" tvg-id="BalatonTV.hu",Balaton TV 🇭🇺
-https://stream.iptvservice.eu/hls/balatontv.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/3H3Ct9f.png" tvg-id="BerenteTV.hu",Berente TV 🇭🇺
-https://stream.streaming4u.hu/BerenteTV/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/0PKqn3V.png" tvg-id="BTV.hu",Bábolnai TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/CqqWtzo.png" tvg-id="BudapestEuropaTelevizio.hu",Budapest Európa Televízió 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/u0AKhzj.png" tvg-id="CityTV.hu",City TV 🇭🇺
-https://citytv.hu/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/rXJtthd.png" tvg-id="CoolTV.hu",Cool TV 🇭🇺
-http://141.94.193.53/Cool_HD/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/vVOEYuj.png" tvg-id="CsurgoTV.hu",Csurgo TV 🇭🇺
-https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/vVOEYuj.png" tvg-id="CsurgoTV.hu",Csurgó TV 🇭🇺
-http://79.120.178.90:1935/csurgotv/csurgolive/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/vVOEYuj.png" tvg-id="CsurgoTV.hu",Csurgó TV 🇭🇺
-https://5cd03f21c7193.streamlock.net/csurgotv/csurgolive/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/0P7QHde.png" tvg-id="DaruTV.hu",Daru TV 🇭🇺
-https://5cd03f21c7193.streamlock.net/darutv/darutvlive/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/aAcORTL.png" tvg-id="DikhTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Dikh TV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/dikh/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/xKJoN8L.png" tvg-id="DSTV.hu",DSTV 🇭🇺
-http://79.120.178.90:1935/dstv/dstvlive/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/YSpqmSO.png" tvg-id="DTV.hu",DTV 🇭🇺
-http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/oPbsSlp.png" tvg-id="Duna.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Duna 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/duna_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uOBQJZS.png" tvg-id="DunaWorld.hu",Duna World HD 🇭🇺
-http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/uOBQJZS.png" tvg-id="DunaWorld.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Duna World 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/duna_world_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/yhMhvPq.png" tvg-id="EgykerTV.hu",Elsö Kerület TV 🇭🇺
-https://iptv01.eurocable.co.hu/EC-EGYKERTVHD/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/OCZ8CfK.png" tvg-id="ESTV.hu",ESTV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay01/HDE032.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/OCZ8CfK.png" tvg-id="ESTV.hu",ESTV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/LdsRz2E.png" tvg-id="EWTNBonumTV.hu",EWTN/Bonum TV 🇭🇺
-https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://www.fehervartv.hu/css/img/icon-1-2.png" tvg-id="FehervarTV.hu",Fehérvár TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/fehervartv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/AF4Sz8Z.png" tvg-id="FEM3.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",FEM3 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/X5N8CHf.png" tvg-id="Film4.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Film4 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/film4_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-id="FilmCafe.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Film Cafe 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/film_cafe/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-id="FilmCafe.hu",Film Cafe Romania 🇭🇺
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/jaKRnzU.png" tvg-id="FilmCafe.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" http-referrer="https://cool-tv.net/",Film Cafe Romania 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/crhsomk.png" tvg-id="FilmMania.hu",Film Mania Romania 🇭🇺
-https://live.colatvromania.com/filmmania/manifest
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/OWqzJyy.png" tvg-id="FilmPlus.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Film+ 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/PLhh0Ps.png" tvg-id="FIXTV.hu",Fix TV 🇭🇺
-https://fixhd.tv:8082/fix/1080i/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-id="FoodNetwork.hu",Food Network 🇭🇺
-http://88.212.7.14/live/fn_hungary/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/fTG99xh.png" tvg-id="Galaxy4.hu",Galaxy4 🇭🇺
-https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/PJ4c4jq.png" tvg-id="GloboTV.hu",Globo TV 🇭🇺
-https://stream.streaming4u.hu/GloboTV/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/TeK6Pzb.png" tvg-id="GolyaTV.hu",Gólya TV 🇭🇺
-https://stream.streaming4u.hu/GolyaTV/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.ibb.co/qJN7Qh2/gran-kicsi.png" tvg-id="GranTV.hu",Gran TV 🇭🇺
-https://stream.medialive.hu/gran/grantvlive/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/RHgaPCk.png" tvg-id="GyongyosiTV.hu",Gyongyosi TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/RHgaPCk.png" tvg-id="GyongyosiTV.hu",Gyöngyösi TV 🇭🇺
-https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/x8shi7l.png" tvg-id="HalomTV.hu",Halom TV 🇭🇺
-rtmp://212.92.13.108/live/livestream1
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://play-lh.googleusercontent.com/uBasB1USS1zI0tdHUbhUg356TwmworMA5P_7UGnhvg3z6LXX6n1bEk7Qj3cE3-yuToA" tvg-id="HangulatTV.hu",Hangulat TV 🇭🇺
-https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/JiWBsLQ.png" tvg-id="HBO2CentralEurope.hu",HBO 2 Central Europe HD 🇭🇺
-http://141.94.193.53/HBO2_HD/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-id="HBO3CentralEurope.hu",HBO 3 Central Europe HD 🇭🇺
-http://141.94.193.53/HBO3_HD/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-id="HBOCentralEurope.hu",HBO Central Europe HD 🇭🇺
-http://141.94.193.53/HBO_HD/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/t5bw1J1.png" tvg-id="HegyvidekTV.hu",Hegyvidek TV 🇭🇺
-https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/t5bw1J1.png" tvg-id="HegyvidekTV.hu",Hegyvidek Tv Budapest 🇭🇺
-https://tv.hegyvidek.hu/stream_mpeg.flv
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/9vPTuBf.png" tvg-id="HetiTV.hu",Heti TV 🇭🇺
-http://213.163.13.122:1559/udp/239.1.10.54:2000
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/zuWQKDm.png" tvg-id="HeviziTV.hu",Hévízi TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KMcR9z9.png" tvg-id="HGTV.hu",HGTV 🇭🇺
-http://88.212.7.14/live/hgtv_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/xmIUDRN.png" tvg-id="HirTV.hu",Hir TV 🇭🇺
-https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/p9YFnpw.png" tvg-id="IzauraTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Izaura TV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/izaura/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/bsDN0lH.png" tvg-id="JaszsagiTersegiTV.hu",Jászsági Térségi TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/wLawFVP.png" tvg-id="JockyTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Jocky TV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/jocky/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/l02znlE.png" tvg-id="KanizsaTV.hu",Kanizsa TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ZMrj2C5.png" tvg-id="KaposTV.hu",Kapos TV 🇭🇺
-https://cloudfront63.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/QcrVj3Q.png" tvg-id="KarcagTV.hu",Karcag TV 🇭🇺
-https://cloudfront41.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/yxwrX2N.png" tvg-id="KecskemetiTV.hu",Kecskemeti TV 🇭🇺
-http://rtmp1.40e.hu:8000/live/ktv.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/yxwrX2N.png" tvg-id="KecskemetiTV.hu",Kecskemeti TV 🇭🇺
-https://eurobioinvest.hu:444/live/ktv.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/Y74Mve1.png" tvg-id="KiskorosTV.hu",Kiskőrös TV 🇭🇺
-https://5cd03f21c7193.streamlock.net/kiskorostv/korostvlive/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/DifVZkz.png" tvg-id="KomaromiTelevizio.hu",Komáromi Televízió 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/dnITSUz.png" tvg-id="KomlosTV.hu",Komlós TV 🇭🇺
-https://stream.streaming4u.hu/KomlosTV/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/Hf122ZD.png" tvg-id="LiceumTV.hu",Liceum TV 🇭🇺
-http://193.225.32.62:8890/live.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/3znYv1N.png" tvg-id="LifeTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Life TV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/lifetv/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/IGajR6G.png" tvg-id="Loversenykozvetites.hu",Lóverseny közvetítés 🇭🇺
-http://87.229.103.60:1935/liverelay/loverseny2.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/r4tgKZK.png" tvg-id="M1.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",M1 HD 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/B0nYT0l.png" tvg-id="M2.hu",M2 🇭🇺
-http://88.212.7.14/live/m2_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/TQ4uJZk.png" tvg-id="M4Sport.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",M4 Sport 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/uatlmvixrr/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/TQ4uJZk.png" tvg-id="M4Sport.hu",M4 Sport 🇭🇺
-http://88.212.7.14/live/m4_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/y21wFd0.png" tvg-id="M5.hu",M5 🇭🇺
-http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/cXajs8V.png" tvg-id="MagyarMoziTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Magyar Mozi TV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/mozi/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/PF3BP4X.png" tvg-id="MakoiVarosiTelevizio.hu",Makói Városi 🇭🇺
-http://makomedia.mikrohalo.hu/hls/makotv.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hzexBLX.png" tvg-id="Match4.hu",Match4 🇭🇺
-http://141.94.193.53/Match4_HD/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009" tvg-id="MAX4.hu",MAX4 🇭🇺
-http://141.94.193.53/MAX4_HD/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/2zCOXmH.png" tvg-id="MezokovesdiTelevizio.hu",Mezőkövesdi Televízió 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/mezokovesdvtv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/yT0RmKi.png" tvg-id="MoraNetTV.hu",Móra-Net TV 🇭🇺
-https://stream.moranettv.hu/live/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Moziklub.svg/1920px-Moziklub.svg.png" tvg-id="Moziklub.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Moziklub 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/moziklub_atk/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/LtCnPFJ.png" tvg-id="MoziPlus.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Mozi+ 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/mozi_plusz/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/NMifecQ.png" tvg-id="Moziverzum.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Moziverzum 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/moziverzum/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://musicplustv.hu/assets/musicplus-logo-smooth.svg" tvg-id="MusicPlusTV.hu",MusicPlus TV 🇭🇺
-http://88.212.7.14/live/music_plus/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/kmQ5vYC.png" tvg-id="MuzsikaTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Muzsika TV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/P0fxUH5.png" tvg-id="OroszlanyiVarosiTelevizio.hu",Oroszlányi Városi Televízió 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-id="OrszaggyulesOGYplenaris.hu",Országgyűlés (Plenáris) 🇭🇺
-http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-id="OrszaggyulesOGYplenaris.hu",Országgyűlés (Plenáris) 🇭🇺
-https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-id="OrszaggyulesOGYTAB.hu",Országgyűlés (Törvényalkotási bizottság) 🇭🇺
-http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/hbblRpZ.png" tvg-id="OrszaggyulesOGYTAB.hu",Országgyűlés (Törvényalkotási bizottság) 🇭🇺
-https://tab.parlament.hu:446/edgelive/smil:mkogytab.smil/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" tvg-id="OxygenMusic.hu",Oxygen Music 🇭🇺
-https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/t0Aq3UD.png" tvg-id="OzdiVarosiTV.hu",Ózdi Városi TV 🇭🇺
-http://stream.nmih.hu:7980/live.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/eSNF9qt.png" tvg-id="OzoneTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Ozone TV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/ozone/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/tXcy50t.png" tvg-id="PaxTV.hu",Pax TV 🇭🇺
-http://213.163.13.122:1559/udp/239.1.10.10:2000
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/5L01wRi.png" tvg-id="PilisTV.hu",PilisTV 🇭🇺
-https://stream.streaming4u.hu/PilisTV/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/VvZEP4s.png" tvg-id="Prime.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Prime 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/prime/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/eKXPBFb.png" tvg-id="PVTV.hu",Putnok Városi TV 🇭🇺
-http://78.47.126.198:5080/LiveApp/streams/902003217052313577741820.m3u8?token=null
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/n39a2DT.png" tvg-id="RakosmenteTV.hu",Rákosmente TV 🇭🇺
-http://rakosmentetv.hu:8080/hls/rmtv.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/VXPpukf.png" tvg-id="RegioPluszTV.hu",RégióPlusz TV 🇭🇺
-https://stream.streaming4u.hu/RegioPluszTV/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ruRshE1.png" tvg-id="RTL.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",RTL 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/PwbLDUQ.png" tvg-id="RTLGold.hu",RTL Gold 🇭🇺
-https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/c4Hhhzs.png" tvg-id="RTLHarom.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",RTL Harom 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/IVv0qrI.png" tvg-id="RTLKetto.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",RTL Ketto 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/RTL_Otthon.svg/1920px-RTL_Otthon.svg.png" tvg-id="RTLOtthon.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",RTL Otthon 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/rtl_otthon_atk/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.ibb.co/GTPs9Xy/9068.png" tvg-id="SIXOTV.hu",SIXO TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay01/HDE038.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/qDNRgSQ.png" tvg-id="SlagerTV.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Slager TV 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ihdk45P.png" tvg-id="SoltvadkertiTelevizio.hu",Soltvadkerti Televízió 🇭🇺
-http://79.120.178.90:1935/soltvadkerttv/soltvlive/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Sorozatklub.svg/1920px-Sorozatklub.svg.png" tvg-id="Sorozatklub.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Sorozatklub 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/sorozatklub_atk/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KsxWZIw.png" tvg-id="SorozatPlus.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Sorozat+ 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/VaVi65F.png" tvg-id="SpektrumHome.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Spektrum Home 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/spektrum_home_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/pbk8c4x.png" tvg-id="Spiler1.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Spiler 1 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/spiler1/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/1e0VsVH.png" tvg-id="Spiler2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Spiler 2 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/spiler2/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/X5X3tKC.png" tvg-id="Sport1.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Sport 1 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/sport1_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/UxflVoU.png" tvg-id="Sport2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",Sport 2 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/sport2_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/Story4_CZ_2026.svg/revision/latest?cb=20260905012248" tvg-id="Story4.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Story4 Czechia 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/story_4_cze_atk/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/Story4_CZ_2026.svg/revision/latest?cb=20260905012248" tvg-id="Story4.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Story4 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/JCu1u2v.png" tvg-id="SuperTV2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Super TV2 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ilRmZtF.png" tvg-id="SzecsenyTV.hu",Szécsény TV 🇭🇺
-http://iptv.eurocable.co.hu/EC-SZECSENYTVHD/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/Eiab9MP.png" tvg-id="SzolnokTV.hu",Szolnok TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/skXYntc.png" tvg-id="TataiTV.hu",Tatai TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/T8ueztB.png" tvg-id="TelePaks.hu",TelePaks 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-id="TheFishingHuntingChannel.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",The Fishing & Hunting Channel HD 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/fishing_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KcTTnUA.png" tvg-id="TheFishingHuntingChannel.hu",The Fishing & Hunting Channel 🇭🇺
-http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/Q2bShnh.png" tvg-id="TiszaTV.hu",Tisza TV 🇭🇺
-https://www.tiszatv.hu/onlinetv/tiszatv_1.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-id="TLC.hu",TLC 🇭🇺
-http://88.212.7.14/live/tlc_hungary/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/Travel_Channel_2D_2014.svg/revision/latest?cb=20180112215118" tvg-id="TravelChannel.hu",Travel Channel 🇭🇺
-http://88.212.7.14/live/travel_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/P4hxWVZ.png" tvg-id="TrimedioTV.hu",Trimedio TV 🇭🇺
-https://stream.streaming4u.hu/TriMedioTV/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/TV2_2008.svg/960px-TV2_2008.svg.png" tvg-id="TV2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV2 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/B02hbcV.png" tvg-id="TV2Comedy.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV2 Comedy 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/tv2_comedy/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/8GFj3XP.png" tvg-id="TV2Sef.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV2 Sef 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/cjypCfu.png" tvg-id="TV4.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",TV4 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/97xpqt0.png" tvg-id="TVBudakalasz.hu",TV Budakalasz 🇭🇺
-https://stream.streaming4u.hu/TVBudakalasz/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/GUVW073.png" tvg-id="TVEger.hu",TV Eger 🇭🇺
-http://stream.tveger.hu:8010/live.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/2LE8xSW.png" tvg-id="TVKeszthely.hu",TV Keszthely 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/KLpZIS6.png" tvg-id="TVPaprika.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",TV Paprika 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://88.212.7.14/live/parpika_hun/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/kzzYLdj.png" tvg-id="TVSzentendre.hu",TV Szentendre 🇭🇺
-https://stream.streaming4u.hu/TVSzentendre/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/WOEqdmx.png" tvg-id="VasarhelyiTelevizio.hu",Vásárhelyi Televízió 🇭🇺
-https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/lEAhKPa.png" tvg-id="Viasat2.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Viasat2 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/viasat2/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/ehx7R3A.png" tvg-id="Viasat3.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Viasat 3 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/viasat3/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/kypSbFX.png" tvg-id="Viasat6.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Viasat 6 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/viasat6/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/9krKKgU.png" tvg-id="VolgyhidTV.hu",Völgyhíd TV 🇭🇺
-https://5cd03f21c7193.streamlock.net/volgyhidtv/mediakft/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/IoHyW7w.png" tvg-id="VTVFuzesabony.hu",VTV Füzesabony 🇭🇺
-https://stream.nmih.hu:7962/live.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/x8jstsh.png" tvg-id="VTVMor.hu",VTV Mór 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/morvtv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/vysX07C.png" tvg-id="WilliamsTV.hu",Williams TV 🇭🇺
-http://79.120.178.90:1935/williams/williamstv/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.ibb.co/hH2KF6W/4792.png" tvg-id="XVTV.hu",XV TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/MLVPf0i.png" tvg-id="ZalaegerszegiTV.hu",Zalaegerszegi TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/xGUlF78.png" tvg-id="Zenebutik.hu" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Zenebutik 🇭🇺
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/zenebutik/index.m3u8
-#EXTINF:-1 group-title="🇭🇺 HUNGARY" tvg-logo="https://i.imgur.com/wPqCtwR.png" tvg-id="ZugloTV.hu",Zuglo TV 🇭🇺
-https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="🇮🇩 INDONESIA" tvg-logo="https://i.postimg.cc/bJpyzPbB/afbtv.png" tvg-id="AFBTVKupang.id" http-referrer="https://afbtvkupang.com/",AFBTV Kupang 🇮🇩
 #EXTVLCOPT:http-referrer=https://afbtvkupang.com/
 https://afbtv.siar.us/live/afbtv.m3u8
