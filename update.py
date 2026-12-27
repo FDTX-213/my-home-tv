@@ -3,8 +3,8 @@ import requests
 from concurrent.futures import ThreadPoolExecutor
 
 # 1. إعداد المصادر
-IPTV_ORG_BASE = "https://iptv-org.github.io/api"
-FREE_TV_M3U = "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+IPTV_ORG_BASE = "https://github.io"
+FREE_TV_M3U = "https://githubusercontent.com"
 
 channels = requests.get(f"{IPTV_ORG_BASE}/channels.json").json()
 feeds = requests.get(f"{IPTV_ORG_BASE}/feeds.json").json()
@@ -135,14 +135,12 @@ except Exception as e:
 # 4. فحص الروابط لتصفية القنوات الميتة والاحتفاظ بالشغالة فقط
 def check_stream(entry):
     url = entry['url']
-    # روابط يوتيوب وديلي موشن غالباً تعمل عبر المشغلات ولا تقبل فحص HEAD التقليدي
     if 'youtube.com' in url or 'youtu.be' in url or 'dailymotion.com' in url:
         return entry
     try:
         headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
         res = requests.get(url, headers=headers, timeout=5, stream=True)
         res.close()
-        # قبول أكواد النجاح (200-399) أو 403/405 التي تعني أن السيرفر حي لكنه يطلب مشغل IPTV
         if res.status_code < 400 or res.status_code in (403, 405):
             return entry
     except Exception:
@@ -186,10 +184,10 @@ for item in working_entries:
     def format_line(group_name):
         return f'#EXTINF:-1 group-title="{group_name}" tvg-logo="{item["logo"]}" tvg-id="{item["ch_id"]}",{name} {flag}\n{item["vlc_opts"]}{item["url"]}\n'
 
-    # التوزيع حسب الأولوية المطلوبة (تمت إزالة الرياضة لتعود لدولها)
+    # التوزيع حسب الأولوية المطلوبة (قائمة Islamic ومسيحية مقتصرة على العربية فقط)
     if (is_christian or (is_religious and is_christian)) and is_arabic:
         christianity_list.append(format_line("🇻🇦 Christianity"))
-    elif is_islamic or (is_religious and is_arabic and not is_christian):
+    elif (is_islamic or (is_religious and not is_christian)) and is_arabic:
         islamic_list.append(format_line("🇸🇦 Islamic"))
     elif 'news' in categories and is_arabic:
         arabia_news_list.append((get_country_rank(c_code), c_code, format_line("🇸🇦 arabia news")))
