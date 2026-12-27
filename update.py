@@ -108,15 +108,20 @@ for s in streams:
     is_christian = any(k in name_lower for k in christian_keywords)
     is_islamic = any(k in name_lower for k in islamic_keywords)
 
-    # صيغة متوافقة تماماً مع كودك الأول الأصلي
+    # تجهيز ترويسات الحماية بصيغة يفهمها Televizo و VLC معاً
+    televizo_attrs = ""
     vlc_opts = ""
     if s.get('user_agent'):
-        vlc_opts += f'#EXTVLCOPT:http-user-agent={s["user_agent"]}\n'
+        ua = s['user_agent'].replace('"', '')
+        televizo_attrs += f' http-user-agent="{ua}"'
+        vlc_opts += f'#EXTVLCOPT:http-user-agent={ua}\n'
     if s.get('referrer'):
-        vlc_opts += f'#EXTVLCOPT:http-referrer={s["referrer"]}\n'
+        ref = s['referrer'].replace('"', '')
+        televizo_attrs += f' http-referrer="{ref}"'
+        vlc_opts += f'#EXTVLCOPT:http-referrer={ref}\n'
 
     def format_line(group_name):
-        return f'#EXTINF:-1 group-title="{group_name}" tvg-logo="{logo}" tvg-id="{ch_id}",{name} {flag}\n{vlc_opts}{stream_url}\n'
+        return f'#EXTINF:-1 group-title="{group_name}" tvg-logo="{logo}" tvg-id="{ch_id}"{televizo_attrs},{name} {flag}\n{vlc_opts}{stream_url}\n'
 
     if is_christian and is_arabic:
         christianity_list.append(format_line("🇻🇦 Christianity"))
