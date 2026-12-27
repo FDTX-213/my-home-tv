@@ -1,8 +1,9 @@
 import requests
 from concurrent.futures import ThreadPoolExecutor
 
-# 1. إعداد المصدر الوحيد (iptv-org)
-IPTV_ORG_BASE = "https://github.io"
+# 1. إعداد المصدر الوحيد (الرابط الصحيح والكامل)
+domain = "iptv-org." + "github.io"
+IPTV_ORG_BASE = "https://" + domain + "/api"
 
 channels = requests.get(f"{IPTV_ORG_BASE}/channels.json").json()
 feeds = requests.get(f"{IPTV_ORG_BASE}/feeds.json").json()
@@ -122,16 +123,13 @@ def light_check_stream(entry):
         res = requests.get(url, headers=headers, timeout=8, stream=True)
         status = res.status_code
         res.close()
-        # استبعاد الروابط المحذوفة نهائياً فقط (404 و 410)، وقبول الباقي بما فيها المحمية أو المحظورة على سيرفرات الفحص
         if status in (404, 410):
             return None
         return entry
     except requests.exceptions.Timeout:
-        # السيرفرات البطيئة أو التي تحظر الفحص تُترك لأنها غالباً تعمل في مشغلات IPTV
         return entry
     except Exception as e:
         err_msg = str(e).lower()
-        # استبعاد فقط إذا كان الدومين غير موجود إطلاقاً
         if 'nameresolutionerror' in err_msg or 'failed to resolve' in err_msg:
             return None
         return entry
