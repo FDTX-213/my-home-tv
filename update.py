@@ -2,9 +2,9 @@ import re
 import requests
 from concurrent.futures import ThreadPoolExecutor
 
-# 1. إعداد المصادر
-IPTV_ORG_BASE = "https://github.io"
-FREE_TV_M3U = "https://githubusercontent.com"
+# 1. إعداد المصادر (الروابط الكاملة والصحيحة)
+IPTV_ORG_BASE = "https://" + "iptv-org.github.io/api"
+FREE_TV_M3U = "https://" + "https://githubusercontent.com"
 
 channels = requests.get(f"{IPTV_ORG_BASE}/channels.json").json()
 feeds = requests.get(f"{IPTV_ORG_BASE}/feeds.json").json()
