@@ -1,10 +1,9 @@
 import re
 import requests
 
-# 1. إعداد المصادر (iptv-org + Free-TV المفتوح عالمياً لكل دول العالم)
+# 1. إعداد المصدر الأساسي الوحيد (iptv-org)
 domain = "iptv-org." + "github.io"
 IPTV_ORG_BASE = "https://" + domain + "/api"
-FREE_TV_M3U = "https://" + "raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
 
 channels = requests.get(f"{IPTV_ORG_BASE}/channels.json").json()
 feeds = requests.get(f"{IPTV_ORG_BASE}/feeds.json").json()
@@ -14,13 +13,6 @@ countries = requests.get(f"{IPTV_ORG_BASE}/countries.json").json()
 
 # خرائط الدول والأعلام
 country_map = {c['code']: f"{c['flag']} {c['name'].upper()}" for c in countries}
-name_to_code = {c['name'].lower(): c['code'] for c in countries}
-name_to_code.update({
-    'uk': 'GB', 'united kingdom': 'GB', 'great britain': 'GB',
-    'uae': 'AE', 'russia': 'RU', 'south korea': 'KR', 'north korea': 'KP',
-    'usa': 'US', 'united states': 'US', 'america': 'US',
-    'bosnia': 'BA', 'czech republic': 'CZ', 'czechia': 'CZ'
-})
 
 logo_map = {}
 for l in logos:
@@ -88,14 +80,23 @@ islamic_list = []
 countries_list = []
 seen_urls = set()
 
-def add_channel_to_groups(ch_id, name, stream_url, c_code, categories, langs, user_agent="", referrer="", custom_logo=""):
-    if not stream_url or stream_url in seen_urls:
-        return
+# إدراج جميع قنوات المصدر الأساسي iptv-org
+for s in streams:
+    ch_id = s.get('channel')
+    stream_url = s.get('url')
+    if ch_id not in channel_map or not stream_url or stream_url in seen_urls:
+        continue
     seen_urls.add(stream_url)
 
+    ch = channel_map[ch_id]
+    c_code = ch.get('country', '')
+    categories = ch.get('categories', [])
+    langs = feed_langs.get((ch_id, s.get('feed')), feed_langs.get((ch_id, None), []))
+    raw_name = s.get('title') or ch.get('name')
+
     # تنظيف الاسم من وسم [Geo-blocked] ليظهر بشكل مرتب
-    clean_name = re.sub(r'\[Geo-blocked\]', '', name, flags=re.IGNORECASE).strip()
-    logo = custom_logo or logo_map.get(ch_id, "")
+    clean_name = re.sub(r'\[Geo-blocked\]', '', raw_name, flags=re.IGNORECASE).strip()
+    logo = logo_map.get(ch_id, "")
     country_group = country_map.get(c_code, "🌐 OTHER")
     flag = country_group.split(" ")[0] if " " in country_group else "🌐"
 
@@ -113,12 +114,12 @@ def add_channel_to_groups(ch_id, name, stream_url, c_code, categories, langs, us
 
     televizo_attrs = ""
     vlc_opts = ""
-    if user_agent:
-        ua = user_agent.replace('"', '')
+    if s.get('user_agent'):
+        ua = s['user_agent'].replace('"', '')
         televizo_attrs += f' http-user-agent="{ua}"'
         vlc_opts += f'#EXTVLCOPT:http-user-agent={ua}\n'
-    if referrer:
-        ref = referrer.replace('"', '')
+    if s.get('referrer'):
+        ref = s['referrer'].replace('"', '')
         televizo_attrs += f' http-referrer="{ref}"'
         vlc_opts += f'#EXTVLCOPT:http-referrer={ref}\n'
 
@@ -138,49 +139,6 @@ def add_channel_to_groups(ch_id, name, stream_url, c_code, categories, langs, us
     else:
         countries_list.append((country_group, format_line(country_group)))
 
-# أولاً: إدراج القنوات المفتوحة عالمياً من مشروع Free-TV/IPTV لجميع دول العالم
-try:
-    ftv_lines = requests.get(FREE_TV_M3U, timeout=15).text.splitlines()
-    for i in range(len(ftv_lines)):
-        if ftv_lines[i].startswith("#EXTINF"):
-            info = ftv_lines[i]
-            url = ftv_lines[i+1].strip() if i + 1 < len(ftv_lines) else ""
-            if not url or not url.startswith("http"):
-                continue
-
-            grp_match = re.search(r'group-title="([^"]+)"', info)
-            logo_match = re.search(r'tvg-logo="([^"]+)"', info)
-            id_match = re.search(r'tvg-id="([^"]+)"', info)
-            raw_name = info.split(",")[-1].strip()
-
-            raw_grp = grp_match.group(1) if grp_match else ""
-            clean_grp = re.sub(r'[^\w\s]', '', raw_grp).strip().lower()
-            c_code = name_to_code.get(clean_grp, "")
-
-            if c_code == 'US' or 'united states' in clean_grp or 'usa' in clean_grp:
-                continue
-
-            display_name = f"{raw_name} [Global]"
-            custom_logo = logo_match.group(1) if logo_match else ""
-            ch_id = id_match.group(1) if id_match else ""
-
-            add_channel_to_groups(ch_id, display_name, url, c_code, [], [], custom_logo=custom_logo)
-except Exception as e:
-    print(f"تحذير: تعذر جلب قائمة Free-TV: {e}")
-
-# ثانياً: إدراج جميع قنوات iptv-org (بما فيها هنغاريا كاملة كما هي)
-for s in streams:
-    ch_id = s.get('channel')
-    if ch_id not in channel_map:
-        continue
-    ch = channel_map[ch_id]
-    langs = feed_langs.get((ch_id, s.get('feed')), feed_langs.get((ch_id, None), []))
-    name = s.get('title') or ch.get('name')
-    add_channel_to_groups(
-        ch_id, name, s.get('url'), ch.get('country', ''),
-        ch.get('categories', []), langs, s.get('user_agent', ''), s.get('referrer', '')
-    )
-
 # ترتيب القوائم
 arabia_news_list.sort(key=lambda x: (x[0], x[1]))
 kids_list.sort(key=lambda x: (x[0], x[1]))
@@ -197,4 +155,4 @@ with open(output_file, "w", encoding="utf-8") as f:
     f.writelines(islamic_list)
     f.writelines([x[1] for x in countries_list])
 
-print(f"تم إنشاء الملف بنجاح بإجمالي {len(seen_urls)} قناة.")
+print(f"تم إنشاء الملف بنجاح بإجمالي {len(seen_urls)} قناة من iptv-org.")
