@@ -811,6 +811,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/pla
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="🐱 kids" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/CHITHIRAM_Transparent_0a0a1cd6-cba5-4899-b22d-ce53fa1236dd.png" tvg-id="Chithiram.in",Chithiram 🇮🇳
 https://cdn.pishow.tv/ott/live/1243/master.m3u8
+#EXTINF:-1 group-title="🐱 kids" tvg-logo="https://dtil.tmsimg.com/assets/s159011_ld_h15_aa.png?lock=720x540" tvg-id="DiscoveryKids.in",Discovery Kids 🇮🇳
+http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
 #EXTINF:-1 group-title="🐱 kids" tvg-logo="https://plain-apac-prod-public.komododecks.com/202609/07/FAoDDiaq0WPescE65173/image.png" tvg-id="DisneyInternationalHD.in",Disney International HD 🇮🇳
 http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1 group-title="🐱 kids" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032BVSR.png?lock=720x540" tvg-id="EpicKids.in",Epic Kids Digital 🇮🇳
@@ -1198,6 +1200,10 @@ http://213.91.179.28:8000/play/a05r
 http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/30/Animal_Planet_2018_II.svg/revision/latest?cb=20191206182106" tvg-id="AnimalPlanet.hu",Animal Planet 🇭🇺
 http://88.212.7.14/live/animal_hun/index.m3u8
+#EXTINF:-1 group-title="🌍 nature" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnimalPlanetHD_Transparent_d36c0ee3-3e3f-4e0c-b3b2-23bfb3c3c2b0.png" tvg-id="AnimalPlanet.in",Animal Planet HD 🇮🇳
+http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
+#EXTINF:-1 group-title="🌍 nature" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnimalPlanetHD_Transparent_d36c0ee3-3e3f-4e0c-b3b2-23bfb3c3c2b0.png" tvg-id="AnimalPlanet.in",Animal Planet 🇮🇳
+http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-id="AnimalPlanet.uk",Animal Planet 🇬🇧
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://i.imgur.com/Czxi7yk.png" tvg-id="AsharqDiscovery.sa",Asharq Discovery 🇸🇦
@@ -1313,6 +1319,10 @@ http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" tvg-id="DiscoveryHomeHealthLatinAmerica.mx",Discovery Home & Health Latin America South 🇲🇽
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 group-title="🌍 nature" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540" tvg-id="DiscoveryScience.in",Discovery Science 🇮🇳
+http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8
+#EXTINF:-1 group-title="🌍 nature" tvg-logo="https://dtil.tmsimg.com/assets/s159108_ld_h15_aa.png?lock=720x540" tvg-id="DiscoveryTurbo.in",Discovery Turbo 🇮🇳
+http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png" tvg-id="DiscoveryTurbo.it",Discovery Turbo 🇮🇹
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://i.imgur.com/OGyeLLR.png" tvg-id="DocuBayTV.in",DocuBay TV 🇮🇳
@@ -1401,6 +1411,10 @@ https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist
 http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600" tvg-id="InvestigationDiscovery.hu",Investigation Discovery 🇭🇺
 http://88.212.7.14/live/id_hun/index.m3u8
+#EXTINF:-1 group-title="🌍 nature" tvg-logo="https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540" tvg-id="InvestigationDiscovery.in",Investigation Discovery HD 🇮🇳
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
+#EXTINF:-1 group-title="🌍 nature" tvg-logo="https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540" tvg-id="InvestigationDiscovery.in",Investigation Discovery 🇮🇳
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" tvg-id="INWILD.nl",InWild 🇳🇱
 https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="🌍 nature" tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" tvg-id="INWILD.nl",INWILD 🇳🇱
@@ -1801,18 +1815,6 @@ https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 #EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/1UUjU26.png" tvg-id="HudaTV.eg",Huda TV 🇪🇬
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
-#EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/IXVSPdJ.png" tvg-id="ImamHusseinTV2.iq",Imam Hussein TV 2 🇮🇶
-http://ar.imamhossaintv.com/live/ih2.m3u8
-#EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/IXVSPdJ.png" tvg-id="ImamHusseinTV2.iq",Imam Hussein TV 2 🇮🇶
-https://live.imamhossaintv.com/live/ih2.m3u8
-#EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/emQRHQZ.png" tvg-id="ImamHusseinTV3.iq",Imam Hussein TV 3 🇮🇶
-http://en.imamhossaintv.com/live/ih3.m3u8
-#EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/emQRHQZ.png" tvg-id="ImamHusseinTV3.iq",Imam Hussein TV 3 🇮🇶
-https://live.imamhossaintv.com/live/ih3.m3u8
-#EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/0UYcylY.png" tvg-id="ImamHusseinTV4.iq",Imam Hussein TV 4 🇮🇶
-http://ur.imamhossaintv.com/live/ih4.m3u8
-#EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/0UYcylY.png" tvg-id="ImamHusseinTV4.iq",Imam Hussein TV 4 🇮🇶
-https://live.imamhossaintv.com/live/ih4.m3u8
 #EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/Oq2Ve7C.png" tvg-id="ImamHusseinTV5.iq",Imam Hussein TV 5 🇮🇶
 http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 group-title="🇸🇦 Islamic" tvg-logo="https://i.imgur.com/lqhU0PY.png" tvg-id="ImamHusseinTV6.iq",Imam Hussein TV 6 🇮🇶
@@ -4838,6 +4840,8 @@ https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5
 https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/xflShTG.png" tvg-id="CBCTelevision.ca",CBC Ottawa (CBOT-DT) 🇨🇦
 https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
+#EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/xflShTG.png" tvg-id="CBCTelevision.ca",CBC Television CBOT-DT 🇨🇦
+http://204.15.194.229:5004/auto/v5.1
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/xflShTG.png" tvg-id="CBCTelevision.ca",CBC Calgary (CBRT-DT) 🇨🇦
 https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/xflShTG.png" tvg-id="CBCTelevision.ca",CBC Vancouver (CBUT-DT) 🇨🇦
@@ -4858,6 +4862,8 @@ https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2M
 https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" tvg-id="CityNewsVancouver.ca",CityNews Vancouver 🇨🇦
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/L7vbROM.png" tvg-id="Citytv.ca",Citytv 🇨🇦
+http://204.15.194.229:5004/auto/v57.1
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/sF2g7KE.png" tvg-id="CKNOFM.ca",Now TV 102.3FM Edmonton (CKNO-FM) 🇨🇦
 https://videostream.jpbgdigital.com/NOWTV.m3u8
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/rpg0bQA.png" tvg-id="CMalayalamTV.ca",C Malayalam TV 🇨🇦
@@ -4982,6 +4988,8 @@ https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
 https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png" tvg-id="IciRDI.ca",ICI RDI 🇨🇦
 https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
+#EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png" tvg-id="IciRDI.ca",Ici RDI 🇨🇦
+http://204.15.194.229:5004/auto/v25.1
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/aeS4Sjv.png" tvg-id="ICnet1.ca",icnet 1 🇨🇦
 https://icnet1hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="🇨🇦 CANADA" tvg-logo="https://i.imgur.com/Ke5xn4E.png" tvg-id="ICnet2.ca",icnet 2 🇨🇦
@@ -17106,10 +17114,6 @@ https://live.presstv.co.uk/hls/ifilmfa.m3u8
 https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8
 #EXTINF:-1 group-title="🇮🇷 IRAN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ilam_TV.png/960px-Ilam_TV.png" tvg-id="IlamTV.ir",Ilam 🇮🇷
 https://ncdn.telewebion.ir/ilam/live/playlist.m3u8
-#EXTINF:-1 group-title="🇮🇷 IRAN" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="IMAMHUSSEINTV1.ir",IMAMHUSSEINTV1 🇮🇷
-http://fa.imamhossaintv.com/live/ih1.m3u8
-#EXTINF:-1 group-title="🇮🇷 IRAN" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" tvg-id="IMAMHUSSEINTV1.ir",IMAMHUSSEINTV1 🇮🇷
-https://live.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 group-title="🇮🇷 IRAN" tvg-logo="https://i.ibb.co/JWXs7csN/en.png" tvg-id="IranJewishTV.ir",Iran Jewish TV 🇮🇷
 http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 #EXTINF:-1 group-title="🇮🇷 IRAN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/%D9%84%D9%88%DA%AF%D9%88_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%BE%D8%B1%D8%B3.jpg/960px-%D9%84%D9%88%DA%AF%D9%88_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%BE%D8%B1%D8%B3.jpg" tvg-id="IranPress.ir",Iran Press 🇮🇷
@@ -25668,8 +25672,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 group-title="🇹🇷 TURKIYE" tvg-logo="https://i.imgur.com/XaJ7fp6.png" tvg-id="AltasTV.tr",Altas TV 🇹🇷
 https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
-#EXTINF:-1 group-title="🇹🇷 TURKIYE" tvg-logo="https://i.imgur.com/QEHKGnG.png" tvg-id="AlZahraTVTurkic.tr",Al-Zahra TV Turkic 🇹🇷
-https://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 group-title="🇹🇷 TURKIYE" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" tvg-id="AnadoluNetTV.tr",Anadolu Net TV 🇹🇷
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 group-title="🇹🇷 TURKIYE" tvg-logo="https://i.imgur.com/6tWCzTp.png" tvg-id="ANews.tr",A News 🇹🇷
@@ -27063,6 +27065,8 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u
 https://webstreaming-2.viewmedia.tv/web_022/Stream/playlist.m3u8
 #EXTINF:-1 group-title="🇿🇦 SOUTH AFRICA" tvg-logo="https://i.imgur.com/SFacyYO.png" tvg-id="HopeChannelAfrica.za",Hope Channel Africa 🇿🇦
 https://jstre.am/live/jsl:i1onRBELcGV.m3u8
+#EXTINF:-1 group-title="🇿🇦 SOUTH AFRICA" tvg-logo="https://tv.justgospelrtv.co.za/logo" tvg-id="JustGospelTV.za",JustGospel TV 🇿🇦
+https://tv.justgospelrtv.co.za/hls/stream.m3u8
 #EXTINF:-1 group-title="🇿🇦 SOUTH AFRICA" tvg-logo="https://i.imgur.com/Hg5YTwu.png" tvg-id="LN24SA.za",LN24SA 🇿🇦
 https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8
 #EXTINF:-1 group-title="🇿🇦 SOUTH AFRICA" tvg-logo="https://i.imgur.com/dYRJ7F0.png" tvg-id="NuViewTV.za",NuView TV 🇿🇦
