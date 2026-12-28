@@ -138,10 +138,10 @@ arab_countries = {
 }
 priority_countries = [
     "SA", "AE", "QA", "EG", "KW", "BH", "OM", "JO", "LB", "SY", "IQ", "PS",
-    "MA", "DZ", "TN", "LY", "SD", "YE", "MR", "SO", "DJ", "KM",
-    "FR", "GB", "RU"
+    "MA", "DZ", "TN", "LY", "SD", "YE", "MR", "SO", "DJ", "KM"
 ]
 
+# قائمة أولوية الدول الأوروبية بالترتيب المطلوب بعد هنغاريا والتشيك
 europe_priority = [
     "FR", "DE", "PL", "IT", "ES", "GB", "NL", "BE", "CH", "AT",
     "SE", "NO", "DK", "FI", "PT", "GR", "RO", "BG", "UA", "RU"
@@ -230,7 +230,9 @@ for s in working_streams:
     elif c_code == "CZ":
         czech_list.append(format_line(country_group))
     elif c_code in europe_codes:
-        europe_list.append((get_europe_rank(c_code), country_group, format_line(country_group)))
+        # إضافة بادئة رقمية خفيفة أو ترتيب صارم لضمان ظهور فرنسا، ألمانيا، بولندا، إيطاليا قبل الدول العربية
+        eu_rank = get_europe_rank(c_code)
+        europe_list.append((eu_rank, country_group, format_line(country_group)))
     elif c_code in arab_countries or (c_code == "US" and is_arabic):
         arab_group_name = "🌍 ARABIC (USA)" if c_code == "US" else country_group
         mena_arab_list.append((get_country_rank(c_code), arab_group_name, format_line(arab_group_name)))
@@ -264,11 +266,22 @@ if os.path.exists(STATIC_FILE):
     if static_lines and not static_lines[-1].endswith("\n"):
         static_lines[-1] += "\n"
 
+# تجميع المجموعات بالترتيب الدقيق: هنغاريا -> التشيك -> أوروبا (فرنسا، ألمانيا، بولندا، إيطاليا...) -> الدول العربية
 dynamic_lines = (
-    [x[2] for x in arabia_news_list] + [x[2] for x in kids_list] + nature_list + christianity_list + islamic_list
-    + hungary_list + czech_list + [x[2] for x in europe_list] + [x[2] for x in mena_arab_list]
-    + [x[1] for x in asia_list] + [x[1] for x in north_america_list] + [x[1] for x in latin_america_list]
-    + [x[1] for x in africa_list] + [x[1] for x in other_regions_list]
+    [x[2] for x in arabia_news_list]
+    + [x[2] for x in kids_list]
+    + nature_list
+    + christianity_list
+    + islamic_list
+    + hungary_list
+    + czech_list
+    + [x[2] for x in europe_list]
+    + [x[2] for x in mena_arab_list]
+    + [x[1] for x in asia_list]
+    + [x[1] for x in north_america_list]
+    + [x[1] for x in latin_america_list]
+    + [x[1] for x in africa_list]
+    + [x[1] for x in other_regions_list]
 )
 
 if ALLOWED_DYNAMIC_GROUPS:
