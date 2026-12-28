@@ -132,7 +132,6 @@ for s, speed in checked_results:
         non_us_streams.append(s)
 
 working_streams = non_us_streams + [item[0] for item in us_best_streams.values()]
-
 arab_countries = {
     "DZ", "BH", "KM", "DJ", "EG", "IQ", "JO", "KW", "LB", "LY",
     "MR", "MA", "OM", "PS", "QA", "SA", "SO", "SD", "SY", "TN", "AE", "YE"
@@ -143,8 +142,16 @@ priority_countries = [
     "FR", "GB", "RU"
 ]
 
+europe_priority = [
+    "FR", "DE", "PL", "IT", "ES", "GB", "NL", "BE", "CH", "AT",
+    "SE", "NO", "DK", "FI", "PT", "GR", "RO", "BG", "UA", "RU"
+]
+
 def get_country_rank(code):
     return priority_countries.index(code) if code in priority_countries else 999
+
+def get_europe_rank(code):
+    return europe_priority.index(code) if code in europe_priority else 999
 
 nature_keywords = ("discovery", "animal", "bbc earth", "nat geo", "national geographic", "nature", "wildlife")
 arabic_news_keywords = ("arabic", "arabi", "jazeera", "arabiya", "hadath", "asharq", "alaraby", "sky news arabia", "almayadeen", "alghad")
@@ -189,6 +196,11 @@ for s in working_streams:
     is_religious = "religious" in categories
     is_christian = any(k in name_lower for k in christian_keywords)
     is_islamic = any(k in name_lower for k in islamic_keywords)
+    is_kids = "kids" in categories
+    is_nature = "documentary" in categories or any(k in name_lower for k in nature_keywords)
+
+    if c_code == "US" and not (is_kids or is_nature or is_arabic):
+        continue
 
     televizo_attrs, vlc_opts = "", ""
     if s.get("user_agent"):
@@ -209,21 +221,22 @@ for s in working_streams:
         islamic_list.append(format_line("🇸🇦 Islamic"))
     elif "news" in categories and is_arabic:
         arabia_news_list.append((get_country_rank(c_code), c_code, format_line("🇸🇦 arabia news")))
-    elif "kids" in categories:
+    elif is_kids:
         kids_list.append((get_country_rank(c_code), c_code, format_line("🐱 kids")))
-    elif "documentary" in categories or any(k in name_lower for k in nature_keywords):
+    elif is_nature:
         nature_list.append(format_line("🌍 nature"))
     elif c_code == "HU":
         hungary_list.append(format_line(country_group))
     elif c_code == "CZ":
         czech_list.append(format_line(country_group))
     elif c_code in europe_codes:
-        europe_list.append((country_group, format_line(country_group)))
-    elif c_code in arab_countries:
-        mena_arab_list.append((get_country_rank(c_code), country_group, format_line(country_group)))
+        europe_list.append((get_europe_rank(c_code), country_group, format_line(country_group)))
+    elif c_code in arab_countries or (c_code == "US" and is_arabic):
+        arab_group_name = "🌍 ARABIC (USA)" if c_code == "US" else country_group
+        mena_arab_list.append((get_country_rank(c_code), arab_group_name, format_line(arab_group_name)))
     elif c_code in asia_codes:
         asia_list.append((country_group, format_line(country_group)))
-    elif c_code in north_america_codes and c_code not in latin_america_codes:
+    elif c_code in north_america_codes and c_code not in latin_america_codes and c_code != "US":
         north_america_list.append((country_group, format_line(country_group)))
     elif c_code in latin_america_codes:
         latin_america_list.append((country_group, format_line(country_group)))
@@ -234,7 +247,7 @@ for s in working_streams:
 
 arabia_news_list.sort(key=lambda x: (x[0], x[1]))
 kids_list.sort(key=lambda x: (x[0], x[1]))
-europe_list.sort(key=lambda x: x[0])
+europe_list.sort(key=lambda x: (x[0], x[1]))
 mena_arab_list.sort(key=lambda x: (x[0], x[1]))
 asia_list.sort(key=lambda x: x[0])
 north_america_list.sort(key=lambda x: x[0])
@@ -253,7 +266,7 @@ if os.path.exists(STATIC_FILE):
 
 dynamic_lines = (
     [x[2] for x in arabia_news_list] + [x[2] for x in kids_list] + nature_list + christianity_list + islamic_list
-    + hungary_list + czech_list + [x[1] for x in europe_list] + [x[2] for x in mena_arab_list]
+    + hungary_list + czech_list + [x[2] for x in europe_list] + [x[2] for x in mena_arab_list]
     + [x[1] for x in asia_list] + [x[1] for x in north_america_list] + [x[1] for x in latin_america_list]
     + [x[1] for x in africa_list] + [x[1] for x in other_regions_list]
 )
