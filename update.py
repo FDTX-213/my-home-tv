@@ -1,10 +1,15 @@
 import concurrent.futures
+import os
 import re
 import requests
 import urllib3
 
 # إخفاء تحذيرات شهادات الأمان لتنظيف السجلات
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+# --- إعدادات الدمج مع القائمة الثابتة ---
+STATIC_FILE = "static.m3u"
+ALLOWED_DYNAMIC_GROUPS = []  # اتركها فارغة [] لجلب الكل، أو ضع أسماء المجموعات المطلوبة
 
 # 1. إعداد المصدر الأساسي الوحيد (iptv-org)
 domain = "iptv-org." + "github.io"
@@ -16,9 +21,22 @@ feeds = requests.get(f"{IPTV_ORG_BASE}/feeds.json").json()
 streams = requests.get(f"{IPTV_ORG_BASE}/streams.json").json()
 logos = requests.get(f"{IPTV_ORG_BASE}/logos.json").json()
 countries = requests.get(f"{IPTV_ORG_BASE}/countries.json").json()
+regions = requests.get(f"{IPTV_ORG_BASE}/regions.json").json()
 
-# خرائط الدول والأعلام
 country_map = {c["code"]: f"{c['flag']} {c['name'].upper()}" for c in countries}
+
+region_countries = {
+    reg["code"]: set(reg.get("countries", [])) for reg in regions
+}
+europe_codes = region_countries.get("EUROPE", set())
+asia_codes = region_countries.get("ASIA", set())
+africa_codes = region_countries.get("AFRICA", set())
+north_america_codes = region_countries.get("NORTHAMERICA", set())
+latin_america_codes = (
+    region_countries.get("SOUTHAMERICA", set())
+    | region_countries.get("CENTRALAMERICA", set())
+    | region_countries.get("CARIBBEAN", set())
+)
 
 logo_map = {}
 for l in logos:
@@ -36,14 +54,11 @@ for fd in feeds:
     if fd.get("is_main"):
       feed_langs[(ch_id, None)] = langs
 
-# استبعاد قنوات البالغين وقنوات الولايات المتحدة (US)
+# استبعاد قنوات البالغين فقط (تمت استعادة الولايات المتحدة US)
 channel_map = {
-    ch["id"]: ch
-    for ch in channels
-    if not ch.get("is_nsfw", False) and ch.get("country") != "US"
+    ch["id"]: ch for ch in channels if not ch.get("is_nsfw", False)
 }
 
-# امتدادات ملفات الفيديو المسجلة (VOD) لاستبعادها قبل الفحص
 vod_extensions = (
     ".mp4",
     ".mkv",
@@ -54,32 +69,48 @@ vod_extensions = (
     ".webm",
     ".mp3",
     ".aac",
+    ".m4v",
 )
+vod_name_keywords = ("vod", "replay", "catchup", "archive", "on demand")
 
 valid_streams = []
 seen_urls = set()
+
 for s in streams:
   ch_id = s.get("channel")
   stream_url = s.get("url")
   if ch_id in channel_map and stream_url and stream_url not in seen_urls:
     clean_url_path = stream_url.split("?")[0].lower()
-    # استبعاد روابط الفيديوهات المسجلة
     if clean_url_path.endswith(vod_extensions):
       continue
+
+    ch = channel_map[ch_id]
+    raw_title = (s.get("title") or ch.get("name") or "").lower()
+    # استبعاد الفيديوهات المسجلة من الاسم لقنوات US
+    if ch.get("country") == "US" and any(
+        k in raw_title for k in vod_name_keywords
+    ):
+      continue
+
     seen_urls.add(stream_url)
     valid_streams.append(s)
 
 print(
-    f"2. جاري فحص {len(valid_streams)} رابط (بث مباشر فقط) وحذف المتوقف"
-    " والفيديوهات..."
+    f"2. جاري فحص {len(valid_streams)} رابط وقياس سرعة الاستجابة (مع تصفية US"
+    " بدقة)..."
 )
 
 
-# دالة فحص البث المباشر الفعلي
+# دالة فحص البث المباشر وقياس سرعة الاستجابة
 def check_stream(s):
   url = s.get("url")
   if not url or not url.startswith(("http://", "https://")):
     return None
+
+  ch_id = s.get("channel")
+  is_us = channel_map[ch_id].get("country") == "US"
+  # مهلة أسرع لقنوات أمريكا (3.5 ثانية) لضمان الإبقاء على السريعة فقط
+  req_timeout = 3.5 if is_us else 6.0
 
   headers = {
       "User-Agent": (
@@ -94,47 +125,80 @@ def check_stream(s):
     with requests.get(
         url,
         headers=headers,
-        timeout=6,
+        timeout=req_timeout,
         stream=True,
         allow_redirects=True,
         verify=False,
     ) as r:
       if r.status_code == 200:
         content_type = r.headers.get("Content-Type", "").lower()
-
-        # استبعاد صفحات الويب أو ملفات الفيديو المباشرة (MP4/WebM)
         if any(
             bad in content_type
             for bad in ("text/html", "video/mp4", "video/webm", "video/x-")
         ):
           return None
 
-        # قراءة أول جزء من الرابط للتأكد من أنه بث مباشر وليس فيديو منتهي (VOD)
         chunk = next(r.iter_content(chunk_size=4096), b"")
         if not chunk:
           return None
 
         text_sample = chunk.decode("utf-8", errors="ignore")
         if "#EXTM3U" in text_sample:
-          # في قوائم m3u8، وجود #EXT-X-ENDLIST يعني أنه فيديو مسجل وليس بثاً مباشراً
+          # استبعاد أي قائمة بث منتهية (فيديو مسجل VOD)
           if "#EXT-X-ENDLIST" in text_sample:
             return None
-        return s
+          # تشديد إضافي على US: التأكد من وجود أجزاء بث حقيقية (.ts / .m3u8 / .aac / .mp4)
+          if is_us and not any(
+              tag in text_sample
+              for tag in ("#EXTINF:", "#EXT-X-STREAM-INF:")
+          ):
+            return None
+
+        response_time = r.elapsed.total_seconds()
+        return (s, response_time)
   except Exception:
     pass
   return None
 
 
-working_streams = []
+checked_results = []
 with concurrent.futures.ThreadPoolExecutor(max_workers=50) as executor:
   for idx, res in enumerate(executor.map(check_stream, valid_streams), 1):
     if res:
-      working_streams.append(res)
+      checked_results.append(res)
     if idx % 1000 == 0 or idx == len(valid_streams):
       print(
-          f"   تم فحص {idx} / {len(valid_streams)} | البث المباشر الشغال:"
-          f" {len(working_streams)}"
+          f"   تم فحص {idx} / {len(valid_streams)} | الشغال:"
+          f" {len(checked_results)}"
       )
+
+# تصفية قنوات US: حذف المكرر والإبقاء على النسخة الأسرع استجابة فقط لكل قناة
+us_best_streams = {}
+non_us_streams = []
+
+for s, speed in checked_results:
+  ch_id = s.get("channel")
+  ch = channel_map[ch_id]
+  if ch.get("country") == "US":
+    raw_name = s.get("title") or ch.get("name") or ""
+    clean_key = re.sub(
+        r"\[.*?\]|\(.*?\)|hd|fhd|sd|4k|uhd", "", raw_name, flags=re.IGNORECASE
+    )
+    clean_key = re.sub(r"\W+", "", clean_key).lower()
+    dedup_key = (ch_id, clean_key)
+
+    if dedup_key not in us_best_streams or speed < us_best_streams[dedup_key][1]:
+      us_best_streams[dedup_key] = (s, speed)
+  else:
+    non_us_streams.append(s)
+
+working_streams = non_us_streams + [
+    item[0] for item in us_best_streams.values()
+]
+print(
+    f"   - تم الاحتفاظ بـ {len(us_best_streams)} قناة أمريكية (US) فريدة"
+    " وسريعة بعد حذف المكرر."
+)
 
 arab_countries = {
     "DZ",
@@ -342,11 +406,18 @@ kids_list = []
 nature_list = []
 christianity_list = []
 islamic_list = []
+
 hungary_list = []
 czech_list = []
-countries_list = []
+europe_list = []
+mena_arab_list = []
+asia_list = []
+north_america_list = []
+latin_america_list = []
+africa_list = []
+other_regions_list = []
 
-# 3. تصنيف القنوات الشغالة فقط
+# 3. تصنيف وتوزيع القنوات الشغالة
 for s in working_streams:
   ch_id = s.get("channel")
   stream_url = s.get("url")
@@ -379,62 +450,3 @@ for s in working_streams:
 
   televizo_attrs = ""
   vlc_opts = ""
-  if s.get("user_agent"):
-    ua = s["user_agent"].replace('"', "")
-    televizo_attrs += f' http-user-agent="{ua}"'
-    vlc_opts += f"#EXTVLCOPT:http-user-agent={ua}\n"
-  if s.get("referrer"):
-    ref = s["referrer"].replace('"', "")
-    televizo_attrs += f' http-referrer="{ref}"'
-    vlc_opts += f"#EXTVLCOPT:http-referrer={ref}\n"
-
-  def format_line(group_name):
-    return (
-        f'#EXTINF:-1 group-title="{group_name}" tvg-logo="{logo}"'
-        f' tvg-id="{ch_id}"{televizo_attrs},{clean_name}'
-        f" {flag}\n{vlc_opts}{stream_url}\n"
-    )
-
-  if is_christian and is_arabic:
-    christianity_list.append(format_line("🇻🇦 Christianity"))
-  elif (is_islamic or (is_religious and not is_christian)) and is_arabic:
-    islamic_list.append(format_line("🇸🇦 Islamic"))
-  elif "news" in categories and is_arabic:
-    arabia_news_list.append(
-        (get_country_rank(c_code), c_code, format_line("🇸🇦 arabia news"))
-    )
-  elif "kids" in categories:
-    kids_list.append(
-        (get_country_rank(c_code), c_code, format_line("🐱 kids"))
-    )
-  elif "documentary" in categories or any(
-      k in name_lower for k in nature_keywords
-  ):
-    nature_list.append(format_line("🌍 nature"))
-  elif c_code == "HU":
-    hungary_list.append(format_line(country_group))
-  elif c_code == "CZ":
-    czech_list.append(format_line(country_group))
-  else:
-    countries_list.append((country_group, format_line(country_group)))
-
-arabia_news_list.sort(key=lambda x: (x[0], x[1]))
-kids_list.sort(key=lambda x: (x[0], x[1]))
-countries_list.sort(key=lambda x: x[0])
-
-output_file = "playlist.m3u"
-with open(output_file, "w", encoding="utf-8") as f:
-  f.write('#EXTM3U x-generator="https://m3u4u.com"\n')
-  f.writelines([x[2] for x in arabia_news_list])
-  f.writelines([x[2] for x in kids_list])
-  f.writelines(nature_list)
-  f.writelines(christianity_list)
-  f.writelines(islamic_list)
-  f.writelines(hungary_list)
-  f.writelines(czech_list)
-  f.writelines([x[1] for x in countries_list])
-
-print(
-    f"\n3. تم إنشاء الملف بنجاح بإجمالي {len(working_streams)} قناة بث مباشر"
-    " شغالة فقط."
-)
