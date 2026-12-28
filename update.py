@@ -1,10 +1,9 @@
 import concurrent.futures
 import re
-from google.colab import files
 import requests
 import urllib3
 
-# إخفاء تحذيرات شهادات الأمان لتنظيف شاشة المخرجات
+# إخفاء تحذيرات شهادات الأمان لتنظيف السجلات
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # 1. إعداد المصدر الأساسي الوحيد (iptv-org)
@@ -37,30 +36,46 @@ for fd in feeds:
     if fd.get("is_main"):
       feed_langs[(ch_id, None)] = langs
 
-# استبعاد قنوات البالغين وقنوات الولايات المتحدة (US) فقط
+# استبعاد قنوات البالغين وقنوات الولايات المتحدة (US)
 channel_map = {
     ch["id"]: ch
     for ch in channels
     if not ch.get("is_nsfw", False) and ch.get("country") != "US"
 }
 
-# تصفية الروابط الأولية قبل الفحص لتوفير الوقت
+# امتدادات ملفات الفيديو المسجلة (VOD) لاستبعادها قبل الفحص
+vod_extensions = (
+    ".mp4",
+    ".mkv",
+    ".avi",
+    ".mov",
+    ".wmv",
+    ".flv",
+    ".webm",
+    ".mp3",
+    ".aac",
+)
+
 valid_streams = []
 seen_urls = set()
 for s in streams:
   ch_id = s.get("channel")
   stream_url = s.get("url")
   if ch_id in channel_map and stream_url and stream_url not in seen_urls:
+    clean_url_path = stream_url.split("?")[0].lower()
+    # استبعاد روابط الفيديوهات المسجلة
+    if clean_url_path.endswith(vod_extensions):
+      continue
     seen_urls.add(stream_url)
     valid_streams.append(s)
 
 print(
-    f"2. جاري فحص {len(valid_streams)} رابط بدقة وحذف المتوقف... (يرجى"
-    " الانتظار)"
+    f"2. جاري فحص {len(valid_streams)} رابط (بث مباشر فقط) وحذف المتوقف"
+    " والفيديوهات..."
 )
 
 
-# دالة فحص حالة البث الفعلي لكل رابط (مثل فحص Colab العميق)
+# دالة فحص البث المباشر الفعلي
 def check_stream(s):
   url = s.get("url")
   if not url or not url.startswith(("http://", "https://")):
@@ -86,26 +101,38 @@ def check_stream(s):
     ) as r:
       if r.status_code == 200:
         content_type = r.headers.get("Content-Type", "").lower()
-        # استبعاد صفحات الويب العادية التي ليست بثاً
-        if "text/html" in content_type:
+
+        # استبعاد صفحات الويب أو ملفات الفيديو المباشرة (MP4/WebM)
+        if any(
+            bad in content_type
+            for bad in ("text/html", "video/mp4", "video/webm", "video/x-")
+        ):
           return None
-        # التأكد من وجود بيانات بث فعلية داخل الرابط
-        for chunk in r.iter_content(chunk_size=1024):
-          if chunk:
-            return s
+
+        # قراءة أول جزء من الرابط للتأكد من أنه بث مباشر وليس فيديو منتهي (VOD)
+        chunk = next(r.iter_content(chunk_size=4096), b"")
+        if not chunk:
+          return None
+
+        text_sample = chunk.decode("utf-8", errors="ignore")
+        if "#EXTM3U" in text_sample:
+          # في قوائم m3u8، وجود #EXT-X-ENDLIST يعني أنه فيديو مسجل وليس بثاً مباشراً
+          if "#EXT-X-ENDLIST" in text_sample:
+            return None
+        return s
   except Exception:
     pass
   return None
 
 
 working_streams = []
-with concurrent.futures.ThreadPoolExecutor(max_workers=40) as executor:
+with concurrent.futures.ThreadPoolExecutor(max_workers=50) as executor:
   for idx, res in enumerate(executor.map(check_stream, valid_streams), 1):
     if res:
       working_streams.append(res)
     if idx % 1000 == 0 or idx == len(valid_streams):
       print(
-          f"   تم فحص {idx} / {len(valid_streams)} | الشغال حالياً:"
+          f"   تم فحص {idx} / {len(valid_streams)} | البث المباشر الشغال:"
           f" {len(working_streams)}"
       )
 
@@ -408,6 +435,6 @@ with open(output_file, "w", encoding="utf-8") as f:
   f.writelines([x[1] for x in countries_list])
 
 print(
-    f"\n3. تم إنشاء الملف بنجاح بإجمالي {len(working_streams)} قناة شغالة فقط."
+    f"\n3. تم إنشاء الملف بنجاح بإجمالي {len(working_streams)} قناة بث مباشر"
+    " شغالة فقط."
 )
-files.download(output_file)
