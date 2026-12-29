@@ -7,7 +7,73 @@ import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 STATIC_FILE = "static.m3u"
-ALLOWED_DYNAMIC_GROUPS = []
+BASE_PLAYLIST_FILE = "base.m3u"
+TRASH_PLAYLIST_FILE = "trash.m3u"
+ALLOWED_DYNAMIC_GROUPS = list()
+
+# 1. قراءة ملف القنوات المحظورة (trash.m3u) لاستبعادها نهائياً
+excluded_ids = set()
+excluded_urls = set()
+
+if os.path.exists(TRASH_PLAYLIST_FILE):
+    print(f"0.1 Reading trash/excluded channels from {TRASH_PLAYLIST_FILE}...")
+    with open(TRASH_PLAYLIST_FILE, "r", encoding="utf-8") as tf:
+        t_lines = [line.strip() for line in tf if line.strip()]
+        i = 0
+        while i < len(t_lines):
+            if t_lines[i].startswith("#EXTINF:"):
+                id_m = re.search(r'tvg-id="([^"]*)"', t_lines[i])
+                if id_m and id_m.group(1):
+                    excluded_ids.add(id_m.group(1))
+                j = i + 1
+                while j < len(t_lines) and t_lines[j].startswith("#"):
+                    j += 1
+                if j < len(t_lines) and t_lines[j].startswith("http"):
+                    excluded_urls.add(t_lines[j])
+                i = j + 1
+            else:
+                i += 1
+    print(f"    Excluded {len(excluded_ids)} channel IDs and {len(excluded_urls)} URLs.")
+
+# 2. قراءة ملفك الأساسي (base.m3u) لحفظ مجموعاتك وترتيبك المفضل
+base_channels_order = list()
+base_channel_group = dict()
+
+if os.path.exists(BASE_PLAYLIST_FILE):
+    print(f"0.2 Reading base playlist from {BASE_PLAYLIST_FILE}...")
+    with open(BASE_PLAYLIST_FILE, "r", encoding="utf-8") as bf:
+        b_lines = [line.strip() for line in bf if line.strip()]
+        i = 0
+        while i < len(b_lines):
+            if b_lines[i].startswith("#EXTINF:"):
+                info = b_lines[i]
+                grp_m = re.search(r'group-title="([^"]*)"', info)
+                id_m = re.search(r'tvg-id="([^"]*)"', info)
+                logo_m = re.search(r'tvg-logo="([^"]*)"', info)
+                name_part = info.split(",")[-1].strip() if "," in info else ""
+
+                c_grp = grp_m.group(1) if grp_m else "OTHER"
+                c_id = id_m.group(1) if id_m else ""
+                c_logo = logo_m.group(1) if logo_m else ""
+
+                j = i + 1
+                while j < len(b_lines) and b_lines[j].startswith("#"):
+                    j += 1
+                s_url = b_lines[j] if j < len(b_lines) else ""
+
+                if c_id and c_id not in excluded_ids and s_url not in excluded_urls:
+                    if c_id not in base_channel_group:
+                        base_channel_group[c_id] = c_grp
+                        base_channels_order.append({
+                            "id": c_id,
+                            "group": c_grp,
+                            "name": name_part,
+                            "logo": c_logo
+                        })
+                i = j + 1
+            else:
+                i += 1
+    print(f"    Loaded {len(base_channels_order)} custom-sorted channels from base.m3u.")
 
 domain = "iptv-org." + "github.io"
 IPTV_ORG_BASE = "https://" + domain + "/api"
@@ -21,11 +87,10 @@ countries = requests.get(f"{IPTV_ORG_BASE}/countries.json").json()
 regions = requests.get(f"{IPTV_ORG_BASE}/regions.json").json()
 
 country_map = {c["code"]: f"{c['flag']} {c['name'].upper()}" for c in countries}
-region_countries = {reg["code"]: set(reg.get("countries", [])) for reg in regions}
+region_countries = {reg["code"]: set(reg.get("countries", list())) for reg in regions}
 
 europe_codes = region_countries.get("EUROPE", set())
 asia_codes = region_countries.get("ASIA", set())
-africa_codes = region_countries.get("AFRICA", set())
 north_america_codes = region_countries.get("NORTHAMERICA", set())
 latin_america_codes = (
     region_countries.get("SOUTHAMERICA", set())
@@ -35,27 +100,34 @@ latin_america_codes = (
 
 logo_map = {l["channel"]: l["url"] for l in logos if l.get("channel") and l.get("url")}
 
-feed_langs = {}
+feed_langs = dict()
 for fd in feeds:
-    ch_id, fd_id, langs = fd.get("channel"), fd.get("id"), fd.get("languages", [])
+    ch_id, fd_id, langs = fd.get("channel"), fd.get("id"), fd.get("languages", list())
     if ch_id:
         feed_langs[(ch_id, fd_id)] = langs
         if fd.get("is_main"):
             feed_langs[(ch_id, None)] = langs
-
-channel_map = {ch["id"]: ch for ch in channels if not ch.get("is_nsfw", False)}
+channel_map = {
+    ch["id"]: ch for ch in channels
+    if not ch.get("is_nsfw", False) and ch["id"] not in excluded_ids
+}
 
 vod_extensions = (
     ".mp4", ".mkv", ".avi", ".mov", ".wmv", ".flv", ".webm", ".mp3", ".aac", ".m4v"
 )
 vod_name_keywords = ("vod", "replay", "catchup", "archive", "on demand")
 
-valid_streams = []
+valid_streams = list()
 seen_urls = set()
 
 for s in streams:
     ch_id, stream_url = s.get("channel"), s.get("url")
-    if ch_id in channel_map and stream_url and stream_url not in seen_urls:
+    if (
+        ch_id in channel_map
+        and stream_url
+        and stream_url not in seen_urls
+        and stream_url not in excluded_urls
+    ):
         if stream_url.split("?")[0].lower().endswith(vod_extensions):
             continue
         ch = channel_map[ch_id]
@@ -107,7 +179,7 @@ def check_stream(s):
         pass
     return None
 
-checked_results = []
+checked_results = list()
 with concurrent.futures.ThreadPoolExecutor(max_workers=50) as executor:
     for idx, res in enumerate(executor.map(check_stream, valid_streams), 1):
         if res:
@@ -115,8 +187,8 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=50) as executor:
         if idx % 1000 == 0 or idx == len(valid_streams):
             print(f"   Checked {idx} / {len(valid_streams)} | Working: {len(checked_results)}")
 
-us_best_streams = {}
-non_us_streams = []
+us_best_streams = dict()
+non_us_streams = list()
 
 for s, speed in checked_results:
     ch_id = s.get("channel")
@@ -129,9 +201,57 @@ for s, speed in checked_results:
         if dedup_key not in us_best_streams or speed < us_best_streams[dedup_key][1]:
             us_best_streams[dedup_key] = (s, speed)
     else:
-        non_us_streams.append(s)
+        non_us_streams.append((s, speed))
 
-working_streams = non_us_streams + [item[0] for item in us_best_streams.values()]
+working_streams_with_speed = non_us_streams + list(us_best_streams.values())
+working_streams_with_speed.sort(key=lambda x: x[1])
+
+working_by_id = dict()
+for s, speed in working_streams_with_speed:
+    working_by_id.setdefault(s.get("channel"), list()).append(s)
+
+base_output_lines = list()
+handled_base_ids = set()
+
+for item in base_channels_order:
+    ch_id = item["id"]
+    if ch_id in handled_base_ids or ch_id in excluded_ids:
+        continue
+    handled_base_ids.add(ch_id)
+
+    streams_list = working_by_id.get(ch_id, list())
+    if not streams_list:
+        continue
+
+    custom_group = item["group"]
+    ch = channel_map.get(ch_id, dict())
+    c_code = ch.get("country", "")
+    country_group = country_map.get(c_code, "")
+    flag = country_group.split(" ")[0] if " " in country_group else ""
+    logo = item["logo"] or logo_map.get(ch_id, "")
+
+    for idx_s, s in enumerate(streams_list, 1):
+        stream_url = s.get("url")
+        raw_name = s.get("title") or ch.get("name") or item["name"]
+        clean_name = re.sub(r"\x5bGeo-blocked\x5d", "", raw_name, flags=re.IGNORECASE).strip()
+        if flag and flag not in clean_name:
+            clean_name = f"{clean_name} {flag}"
+        if idx_s > 1:
+            clean_name = f"{clean_name} ({idx_s})"
+
+        televizo_attrs, vlc_opts = "", ""
+        if s.get("user_agent"):
+            ua = s["user_agent"].replace('"', "")
+            televizo_attrs += f' http-user-agent="{ua}"'
+            vlc_opts += f"#EXTVLCOPT:http-user-agent={ua}\n"
+        if s.get("referrer"):
+            ref = s["referrer"].replace('"', "")
+            televizo_attrs += f' http-referrer="{ref}"'
+            vlc_opts += f"#EXTVLCOPT:http-referrer={ref}\n"
+
+        base_output_lines.append(
+            f'#EXTINF:-1 group-title="{custom_group}" tvg-logo="{logo}" tvg-id="{ch_id}"{televizo_attrs},{clean_name}\n{vlc_opts}{stream_url}\n'
+        )
 arab_countries = {
     "DZ", "BH", "KM", "DJ", "EG", "IQ", "JO", "KW", "LB", "LY",
     "MR", "MA", "OM", "PS", "QA", "SA", "SO", "SD", "SY", "TN", "AE", "YE"
@@ -140,8 +260,6 @@ priority_countries = [
     "SA", "AE", "QA", "EG", "KW", "BH", "OM", "JO", "LB", "SY", "IQ", "PS",
     "MA", "DZ", "TN", "LY", "SD", "YE", "MR", "SO", "DJ", "KM"
 ]
-
-# قائمة أولوية الدول الأوروبية بالترتيب المطلوب بعد هنغاريا والتشيك
 europe_priority = [
     "FR", "DE", "PL", "IT", "ES", "GB", "NL", "BE", "CH", "AT",
     "SE", "NO", "DK", "FI", "PT", "GR", "RO", "BG", "UA", "RU"
@@ -174,14 +292,26 @@ islamic_keywords = (
 )
 non_arabic_exclude = ("bangla", "urdu", "english", "french", "persian", "farsi", "turkish", "indonesian", "malay")
 
-arabia_news_list, kids_list, nature_list, christianity_list, islamic_list = [], [], [], [], []
-hungary_list, czech_list, europe_list, mena_arab_list, asia_list, north_america_list, latin_america_list, africa_list, other_regions_list = [], [], [], [], [], [], [], [], []
+new_arabia_news = list()
+new_kids = list()
+new_nature = list()
+new_christianity = list()
+new_islamic = list()
+new_hungary = list()
+new_czech = list()
+new_europe = list()
+new_mena_arab = list()
+new_asia = list()
+new_north_america = list()
 
-for s in working_streams:
+for s, _ in working_streams_with_speed:
     ch_id, stream_url = s.get("channel"), s.get("url")
+    if ch_id in handled_base_ids:
+        continue
+
     ch = channel_map[ch_id]
-    c_code, categories = ch.get("country", ""), ch.get("categories", [])
-    langs = feed_langs.get((ch_id, s.get("feed")), feed_langs.get((ch_id, None), []))
+    c_code, categories = ch.get("country", ""), ch.get("categories", list())
+    langs = feed_langs.get((ch_id, s.get("feed")), feed_langs.get((ch_id, None), list()))
     raw_name = s.get("title") or ch.get("name")
     clean_name = re.sub(r"\x5bGeo-blocked\x5d", "", raw_name, flags=re.IGNORECASE).strip()
     logo = logo_map.get(ch_id, "")
@@ -216,48 +346,39 @@ for s in working_streams:
         return f'#EXTINF:-1 group-title="{group_name}" tvg-logo="{logo}" tvg-id="{ch_id}"{televizo_attrs},{clean_name} {flag}\n{vlc_opts}{stream_url}\n'
 
     if is_christian and is_arabic:
-        christianity_list.append(format_line("🇻🇦 Christianity"))
+        new_christianity.append(format_line("🇻🇦 Christianity"))
     elif (is_islamic or (is_religious and not is_christian)) and is_arabic:
-        islamic_list.append(format_line("🇸🇦 Islamic"))
+        new_islamic.append(format_line("🇸🇦 Islamic"))
     elif "news" in categories and is_arabic:
-        arabia_news_list.append((get_country_rank(c_code), c_code, format_line("🇸🇦 arabia news")))
+        new_arabia_news.append((get_country_rank(c_code), c_code, format_line("🇸🇦 arabia news")))
     elif is_kids:
-        kids_list.append((get_country_rank(c_code), c_code, format_line("🐱 kids")))
+        new_kids.append((get_country_rank(c_code), c_code, format_line("🐱 kids")))
     elif is_nature:
-        nature_list.append(format_line("🌍 nature"))
+        new_nature.append(format_line("🌍 nature"))
     elif c_code == "HU":
-        hungary_list.append(format_line(country_group))
+        new_hungary.append(format_line(country_group))
     elif c_code == "CZ":
-        czech_list.append(format_line(country_group))
+        new_czech.append(format_line(country_group))
     elif c_code in europe_codes:
-        # إضافة بادئة رقمية خفيفة أو ترتيب صارم لضمان ظهور فرنسا، ألمانيا، بولندا، إيطاليا قبل الدول العربية
-        eu_rank = get_europe_rank(c_code)
-        europe_list.append((eu_rank, country_group, format_line(country_group)))
+        new_europe.append((get_europe_rank(c_code), country_group, format_line(country_group)))
     elif c_code in arab_countries or (c_code == "US" and is_arabic):
         arab_group_name = "🌍 ARABIC (USA)" if c_code == "US" else country_group
-        mena_arab_list.append((get_country_rank(c_code), arab_group_name, format_line(arab_group_name)))
+        new_mena_arab.append((get_country_rank(c_code), arab_group_name, format_line(arab_group_name)))
     elif c_code in asia_codes:
-        asia_list.append((country_group, format_line(country_group)))
+        new_asia.append((country_group, format_line(country_group)))
     elif c_code in north_america_codes and c_code not in latin_america_codes and c_code != "US":
-        north_america_list.append((country_group, format_line(country_group)))
-    elif c_code in latin_america_codes:
-        latin_america_list.append((country_group, format_line(country_group)))
-    elif c_code in africa_codes:
-        africa_list.append((country_group, format_line(country_group)))
+        new_north_america.append((country_group, format_line(country_group)))
     else:
-        other_regions_list.append((country_group, format_line(country_group)))
+        continue
 
-arabia_news_list.sort(key=lambda x: (x[0], x[1]))
-kids_list.sort(key=lambda x: (x[0], x[1]))
-europe_list.sort(key=lambda x: (x[0], x[1]))
-mena_arab_list.sort(key=lambda x: (x[0], x[1]))
-asia_list.sort(key=lambda x: x[0])
-north_america_list.sort(key=lambda x: x[0])
-latin_america_list.sort(key=lambda x: x[0])
-africa_list.sort(key=lambda x: x[0])
-other_regions_list.sort(key=lambda x: x[0])
+new_arabia_news.sort(key=lambda x: (x[0], x[1]))
+new_kids.sort(key=lambda x: (x[0], x[1]))
+new_europe.sort(key=lambda x: (x[0], x[1]))
+new_mena_arab.sort(key=lambda x: (x[0], x[1]))
+new_asia.sort(key=lambda x: x[0])
+new_north_america.sort(key=lambda x: x[0])
 
-static_lines = []
+static_lines = list()
 if os.path.exists(STATIC_FILE):
     with open(STATIC_FILE, "r", encoding="utf-8") as sf:
         for line in sf:
@@ -266,22 +387,19 @@ if os.path.exists(STATIC_FILE):
     if static_lines and not static_lines[-1].endswith("\n"):
         static_lines[-1] += "\n"
 
-# تجميع المجموعات بالترتيب الدقيق: هنغاريا -> التشيك -> أوروبا (فرنسا، ألمانيا، بولندا، إيطاليا...) -> الدول العربية
 dynamic_lines = (
-    [x[2] for x in arabia_news_list]
-    + [x[2] for x in kids_list]
-    + nature_list
-    + christianity_list
-    + islamic_list
-    + hungary_list
-    + czech_list
-    + [x[2] for x in europe_list]
-    + [x[2] for x in mena_arab_list]
-    + [x[1] for x in asia_list]
-    + [x[1] for x in north_america_list]
-    + [x[1] for x in latin_america_list]
-    + [x[1] for x in africa_list]
-    + [x[1] for x in other_regions_list]
+    base_output_lines
+    + [x[2] for x in new_arabia_news]
+    + [x[2] for x in new_kids]
+    + new_nature
+    + new_christianity
+    + new_islamic
+    + new_hungary
+    + new_czech
+    + [x[2] for x in new_europe]
+    + [x[2] for x in new_mena_arab]
+    + [x[1] for x in new_asia]
+    + [x[1] for x in new_north_america]
 )
 
 if ALLOWED_DYNAMIC_GROUPS:
