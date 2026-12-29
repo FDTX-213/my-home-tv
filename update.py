@@ -258,7 +258,8 @@ arab_countries = {
 }
 priority_countries = [
     "SA", "AE", "QA", "EG", "KW", "BH", "OM", "JO", "LB", "SY", "IQ", "PS",
-    "MA", "DZ", "TN", "LY", "SD", "YE", "MR", "SO", "DJ", "KM"
+    "MA", "DZ", "TN", "LY", "SD", "YE", "MR", "SO", "DJ", "KM",
+    "FR", "DE", "PL", "IT", "ES", "GB"
 ]
 europe_priority = [
     "FR", "DE", "PL", "IT", "ES", "GB", "NL", "BE", "CH", "AT",
@@ -272,6 +273,7 @@ def get_europe_rank(code):
     return europe_priority.index(code) if code in europe_priority else 999
 
 nature_keywords = ("discovery", "animal", "bbc earth", "nat geo", "national geographic", "nature", "wildlife")
+sport_keywords = ("sport", "sports", "bein", "ssc", "alkass", "arriadia", "رياضة", "الرياضية", "الكأس", "أبوظبي الرياضية", "دبي الرياضية")
 arabic_news_keywords = ("arabic", "arabi", "jazeera", "arabiya", "hadath", "asharq", "alaraby", "sky news arabia", "almayadeen", "alghad")
 christian_keywords = (
     "koogi", "كوجي", "sat-7", "sat7", "aghapy", "ctv", "me sat", "mesat", "alfady",
@@ -293,6 +295,7 @@ islamic_keywords = (
 non_arabic_exclude = ("bangla", "urdu", "english", "french", "persian", "farsi", "turkish", "indonesian", "malay")
 
 new_arabia_news = list()
+new_sports = list()
 new_kids = list()
 new_nature = list()
 new_christianity = list()
@@ -327,8 +330,10 @@ for s, _ in working_streams_with_speed:
     is_christian = any(k in name_lower for k in christian_keywords)
     is_islamic = any(k in name_lower for k in islamic_keywords)
     is_kids = "kids" in categories
+    is_sport = "sports" in categories or any(k in name_lower for k in sport_keywords)
     is_nature = "documentary" in categories or any(k in name_lower for k in nature_keywords)
 
+    # الاحتفاظ بالقنوات الأمريكية فقط إذا كانت أطفال أو طبيعة أو عربية (واستبعاد الرياضية الأمريكية)
     if c_code == "US" and not (is_kids or is_nature or is_arabic):
         continue
 
@@ -351,6 +356,8 @@ for s, _ in working_streams_with_speed:
         new_islamic.append(format_line("🇸🇦 Islamic"))
     elif "news" in categories and is_arabic:
         new_arabia_news.append((get_country_rank(c_code), c_code, format_line("🇸🇦 arabia news")))
+    elif is_sport:
+        new_sports.append((get_country_rank(c_code), c_code, format_line("⚽ Sport")))
     elif is_kids:
         new_kids.append((get_country_rank(c_code), c_code, format_line("🐱 kids")))
     elif is_nature:
@@ -372,6 +379,7 @@ for s, _ in working_streams_with_speed:
         continue
 
 new_arabia_news.sort(key=lambda x: (x[0], x[1]))
+new_sports.sort(key=lambda x: (x[0], x[1]))
 new_kids.sort(key=lambda x: (x[0], x[1]))
 new_europe.sort(key=lambda x: (x[0], x[1]))
 new_mena_arab.sort(key=lambda x: (x[0], x[1]))
@@ -390,6 +398,7 @@ if os.path.exists(STATIC_FILE):
 dynamic_lines = (
     base_output_lines
     + [x[2] for x in new_arabia_news]
+    + [x[2] for x in new_sports]
     + [x[2] for x in new_kids]
     + new_nature
     + new_christianity
