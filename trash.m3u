@@ -7262,4 +7262,85 @@ https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8
 https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇿🇼 ZIMBABWE" tvg-logo="https://i.imgur.com/4BNVhoC.png" tvg-id="YadahTV.zw",Yadah TV 🇿🇼
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_018/Stream/playlist.m3u8
+#EXTM3U x-generator="https://m3u4u.com/"
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="" tvg-id="MuslimNetworkTV.us",Muslim Network TV 🇺🇸
+https://afghantv.app/hls2/muslimnetwork/index.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/9O3DHRB.png" tvg-id="SafeerTV.uk",Safeer TV 🇬🇧
+https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/vDB8HFq.png" tvg-id="LazioStyleChannel.it",Lazio Style Channel HD 🇮🇹
+https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/UDJ0P5Q.png" tvg-id="QazSport.kz",QazSport 🇰🇿
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/cFTR4kC.png" tvg-id="MRTVSports.mm",MRTV Sports 🇲🇲
+https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/5zMxDYq.png" tvg-id="DigiSport1.ro",Digi Sport 1 🇷🇴
+https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/KWDUi3v.png" tvg-id="DigiSport2.ro",Digi Sport 2 🇷🇴
+https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/Knj9I6f.png" tvg-id="DigiSport4.ro",Digi Sport 4 🇷🇴
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/T1ci5UK.png" tvg-id="DigiSport3.ro",Digi Sport 3 🇷🇴
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.ibb.co/d4G2PD9s/cantho3-2025.png" tvg-id="CanThoTV3.vn",Can Tho TV 3 🇻🇳
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.ibb.co/d4G2PD9s/cantho3-2025.png" tvg-id="CanThoTV3.vn",Cần Thơ TV3 🇻🇳
+https://live.canthotv.vn/cs3/tv/chunklist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/QckiN3H.png" tvg-id="QuangNgaiTV.vn",Quảng Ngãi TV1 🇻🇳
+https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/gp1Ao4s.jpeg" tvg-id="92NewsHD.pk",92 News HD 🇵🇰
+http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/c9q6oT0.png" tvg-id="MRTVEntertainment.mm",MRTV Entertainment 🇲🇲
+https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/uyv7oJH.png" tvg-id="MRTV.mm",MRTV 🇲🇲
+https://mrtvott.com/cache/MRTV-HD/master.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/RX6IwK8.png" tvg-id="ShakthiTV.lk",Shakthi TV 🇱🇰
+https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/GbSyELe.png" tvg-id="13Kids.cl",13 Kids 🇨🇱
+https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" tvg-id="SMTV.id",SMTV 🇮🇩
+http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-id="4FunKids.pl",4 Fun Kids 🇵🇱
+https://stream.4fun.tv:8889/hls/4fk.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/tbtF40p.png" tvg-id="BantenTV.id",Banten TV 🇮🇩
+https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-id="4FunKids.pl",4 Fun Kids 🇵🇱 (2)
+https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/fGUlCY3.png" tvg-id="Pop.uk",Pop 🇬🇧
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/d8dQo6E.png" tvg-id="MQTV.id",MQTV 🇮🇩
+https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512" tvg-id="ABCKids.au",ABC Kids 🇦🇺
+https://c.mjh.nz/abc-kids.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/fGUlCY3.png" tvg-id="Pop.uk",Pop 🇬🇧 (2)
+https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/playlist/amg01753-narrativeentert-popkids-samsunguk/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png" tvg-id="TVMu.id",TV Mu 🇮🇩
+https://e.siar.us/live/tvmu.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/SbBKr8L.png" tvg-id="BabySharkTV.us",Baby Shark TV 🇺🇸
+https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/fGUlCY3.png" tvg-id="Pop.uk",Pop 🇬🇧 (3)
+https://rakutenaa-narrative-popkids-rakuten-uwrx0.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-narrative-popkids-rakuten/cb553d1e726c648b9dd43e6fd4ef41a8dd2406fc087a8d6933fb4b926bc10f41f8eda29ab30fb02b04940fa73f4e380d4d1a9a4ace0362d7b66aa9512a7d127f8adaf471d89c1617b2c11f5d7fe021414efc0e14d025522288a93c019738b3761d5cb95c3a1862cff90bfc7000c7800bda62218ba4dd7c387c0c5e820c5feda643a6fde90e43d038a4e21e1bc72560ddbc139d9773efd59202cd16e92aac50bfa1cabad21aadbcb032fd14dd370656367897944694cc53a4dfe80353f472204f1251f4a69da43f56e146474fc7fac5a9179979aa99378e646de16ae84e8023b578be1ba2e043a9a3bce04b454be2ae1f3575a4e1f9d9f9617ee437fda0a489212d9fbb4d2814cb20dc202a6e94adca40d2931095ec51efde68192bff9c448996b7979dd4e728892e90879ee03c465d5c16169062a19563cf2cd36c97c2122f5b5845aa9f27a0ecbb5b3e3836ecef5fd00024bdde9d8adc0b04d3651a489a06b33f54359b6436078f5cf89e2f53992a0b9c302fc450308945f4ac5e93cdbfb45663e584bf28906eeba635d6f314a06e396616aae2292d20261ec7eb64574513aa44e0c0f5f3631f09e885a594a6016f5661420a56d9888f719f9dff390d1fc521600a30431390078e39885904022b994b9ef85e25d44b7928b7f272595c35959ae58584d39a14ec25afa592382b286667b8250c256becbb8c52f84a22141d5b891d6145b21f000a80e7c8e18abf69cf915ba937700666c9f1034e1b2001097acac13a8f06b3ca48efca9a0498bdd4431ff856d300148defd869eee482c270029fae521515feb940e25603e225fd08d2ae1aaab15115232e545efd8d5bf14bbcd18ef8229e5ecb25672ab220ebc6a6d9b86752f4ae4b232336570271567a297ecbb0a4670f76a2ae26ed48f2ee5bbd541a243a4584c26a2887ec64239f3a7074a0aedfb4aecb1715cd61e67ccc7371c03d6907c0ee69b0f9d883fb837c6b10d5b7b249a99e9f88c8c2c25418610861c2930f0f0db24bf18814deb80e79fdb69ffcca6be51c8852ad8da527f033b2912e6cc4e09cfae848105a4a45c3c2f8f407deb21e370619b1f74f3bad84dda775fcebb23e2bfa5ac186264c8c1b507ec78dfc25e90a99c7180bc6a64a50e45513e0d6a7213fe905f301157cd3faa04d2dc8e22eb26cbadbce2e6dad293fc5667f408d5db4ae926a7cd3a4305552d93c218772b0e2886d75618b975f14125c1f340ed64b7d0dc51f498433bbc5c0924c01ab28a83e1eef608ae37e86912dccd2e5d08fc711448ed52e34d33ec6009a02c9fcaedd198572488b49b23b40a9f6fddde9fbe596e6f63f7839b766be2be957b8e78ab0540f2b5bff2e1a6b0bd53cc42a3f72b5e174c1866c49a7f8d626e2237564233511ec30b5bd12696402a8c75cbcfc4b43404d12c9e22f86329d642aa27656ba1368333e367360a5b6ec3aff08fd5690c65e29c0a4bc8307c68d1effbfa7d79b680fe373076f79bc96aeb0f16014fbb5a8b01449a2ca44b232541c0aa3fb837632e3e40502d987ac55989d42a639172b4ef3ad8f13ec5ea313cb7e7efb1af2de6c4c97c976583a812ca9df7c459949ff0a01e56684406dd91d6753563d867ac7580b602df17283f8fc1a4e748501c96a683cbbe3fe8da83f57220d440f54051271ce412dc5192c4bea132f9b368dc28fec6585ee428d299dfdb38d1521d8c5f0c5922e892fe19290d28ce7b0ae685d481cc8b3c606a42905c4fd69b10cf3fe3406ec17a28b7387405e60c7060763cb9661176182a37d8deb4fb16b8b1ebafa88e1cd6fc8dbb5022bbe5407f552c22990723e574fcd60ad882b27e3aee91ba46d4ef0e5a9bbc4fe41e5f3c126db4da0c79ab0a805aad763294685386e1b742329ec749c3f0e907ef142f95da37d23fb268f455e31e5a99e61f1e35b38447e03d75a92772652d22229293040d7c538a6de867c4771221a55e6da1bd1114dbb225451968722e9d6f7619553d59eb5f650295a7b34fd71385575d06b6f5d16bca7f5c7033bc63aca1e0ab39093e9790a218b9b58bb910461c1f1c626f73dd57de405a670124f089d5d571cbd176d3e631d7e739c4b27ef8ca396a52e2c6364b0cb38015abbf0a149bf386d7a45138130513026/17/1920x1080_5903040/index.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png" tvg-id="SMTV.id" http-referrer="https://smtv.digital/",SMTV 🇮🇩 (2)
+#EXTVLCOPT:http-referrer=https://smtv.digital/
+https://e.siar.us/live/smtv.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/D5ylCiX.png" tvg-id="Balastan.kg",Balastan 🇰🇬
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://chikitoonz.com/site/wp-content/uploads/2024/08/logochikitoonz2.png" tvg-id="Chikitoonz.pe",Chikitoonz 🇵🇪
+http://45.70.201.81:8000/play/a00p/index.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://tv.loolookids.com/assets/identity/logo.png" tvg-id="LooLooKidsTV.ro",LooLoo Kids TV 🇷🇴
+http://91.235.165.117:8001/play/a08v/index.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" tvg-id="NickJr.bg",Nick Jr. 🇧🇬
+http://212.70.131.37:8000/play/a01t
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" tvg-id="Nickelodeon.ro",Nickelodeon 🇷🇴
+http://91.235.165.117:8001/play/a05z/index.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/fGUlCY3.png" tvg-id="Pop.uk",Pop 🇬🇧 (5)
+https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/cP56PrG.png" tvg-id="SkwadPlay.us",SKWAD 🇺🇸
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/YNx0j1b.png" tvg-id="WatchitKID.us",Watch it KID! 🇺🇸
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-id="DisneyJunior.ro",Disney Junior 🇷🇴
+https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
+#EXTINF:-1 group-title="اريد حذفها" tvg-logo="https://i.imgur.com/DUY5WXf.png" tvg-id="AKTV.id" http-referrer="https://aktvuhfdigital.tv/Livestream/aktv",AKTV 🇮🇩
+#EXTVLCOPT:http-referrer=https://aktvuhfdigital.tv/Livestream/aktv
+https://akativi.siar.us/live/akativi.m3u8
 
